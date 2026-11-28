@@ -88329,6 +88329,82 @@
       "reservation_id": "17a39ae1d9d497e241f6",
       "reserved_at": "2026-11-27T20:03:32.230Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43103503",
+      "title": "Lateral, dorsoventral and anterioposterior shifts in resting state functional connectivity after GABA A receptor agonistic and antagonistic treatment in the rat brain.",
+      "doi": "10.1016/j.mri.2026.110860",
+      "source_title": "Lateral, dorsoventral and anterioposterior shifts in resting state functional connectivity after GABA A receptor agonistic and antagonistic treatment in the rat brain.",
+      "abstract": "GABA is the primary inhibitory neurotransmitter in the mammalian brain. In the present study, we assessed functional connectivity (rs-FC) in the rat brain after challenge with the GABA A receptor (R) agonist and antagonist muscimol (MUS) and bicuculline (BIC), respectively. Rs-fMRI measurements were performed on 12 male Wistar rats anaesthetized with a mixture of ketamine (0.45 mg/kg) and xylazine (0.2 mg/kg) in baseline (BAS) and after intraperitoneal injection of MUS (1 mg/kg) and BIC (1 mg/kg). Data were analyzed with both independent component and neural traffic (NT) analysis. Comparisons to BAS as well as between agonistic and antagonistic treatment evidenced that activations and deactivations in neocortex, basal ganglia, thalamic nuclei, limbic system and brain stem, along with voxel-wise increases and decreases of NT, shifted between sides or between portions of individual regions in dorsoventral and/or anterioposterior direction. The appearance or disappearance of activations in a specific brain region may be interpreted to reflect, at least in part, elevated and reduced direct GABA A R agonistic and antagonistic action, respectively, in the afferent and efferent connections of the region in question. Apart from the actual synaptic flow of inhibitory neurotransmitter, however, the increase or decrease of NT relative to BAS also reflects the concomitant effects of those neurotransmitters subject to inhibitory GABAergic action. Thereby, the initial point of BAS as well as challenge is the neurochemical condition exerted by the N-methyl d-aspartate receptor antagonistic and α 2 adrenoreceptor agonistic action of ketamine and xylazine, respectively.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103503/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43103503",
+        "doi": "10.1016/j.mri.2026.110860",
+        "journal": "Magnetic resonance imaging",
+        "publication_year": 2026,
+        "hydrated_at": "2026-11-28T12:00:14.005Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "ed88d3856c83d8311a01",
+      "reserved_at": "2026-11-28T12:00:25.757Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -88373,17 +88449,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 633,
+    "total_reservations": 634,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 158,
+      "4": 159,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 633
+      "SOURCE_VERIFIED": 634
     },
     "batches": [
       {
@@ -88403,7 +88479,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 133,
+        "count": 134,
         "pr_number": null,
         "blocker": null
       }
