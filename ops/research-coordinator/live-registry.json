@@ -88405,6 +88405,158 @@
       "reservation_id": "ed88d3856c83d8311a01",
       "reserved_at": "2026-11-28T12:00:25.757Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43107162",
+      "title": "Mirtazapine for the Treatment of Methamphetamine Use among Individuals Receiving Medication for Opioid Use Disorders.",
+      "doi": "10.1016/j.conctc.2026.101712",
+      "source_title": "Mirtazapine for the Treatment of Methamphetamine Use among Individuals Receiving Medication for Opioid Use Disorders.",
+      "abstract": "The concurrent use of opioids and methamphetamine, recognized as the \"fourth wave\" of the opioid crisis in the United States, poses an urgent public health challenge. This pattern of co-use is linked to heightened psychiatric comorbidities, poor treatment adherence, severe sleep disturbances, and elevated overdose mortality. Mirtazapine, an atypical antidepressant that enhances serotonergic and noradrenergic neurotransmission, has shown promise in reducing stimulant use, improving sleep quality, and alleviating withdrawal symptoms. However, its therapeutic potential in individuals with co-occurring opioid use disorder (OUD) and methamphetamine use disorder (MUD) has not yet been evaluated. This Phase 2 randomized, double-blind, placebo-controlled clinical trial (NCT05181891) will be conducted at Washington State University, Spokane, United States. Sixty adults receiving methadone or buprenorphine/naloxone for OUD, with toxicologically confirmed methamphetamine use, will be randomized (1:1) to receive either mirtazapine (target dose: 45 mg/day) or placebo for 10 weeks. All participants will receive Contingency Management (CM) to support medication adherence, monitored using the Medication Event Monitoring System (MEMS). The primary outcome is biochemically verified methamphetamine use. Secondary outcomes include medication adherence, sleep quality, and treatment safety and tolerability. This trial will provide controlled data on the efficacy and safety of mirtazapine in individuals with co-occurring OUD and MUD. Results may inform integrated therapeutic strategies targeting stimulant use and sleep disturbances in this high-risk population. ClinicalTrials.gov Identifier: NCT06323837. Registered 21 March 2024, https://clinicaltrials.gov/study/NCT06323837.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107162/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43107162",
+        "doi": "10.1016/j.conctc.2026.101712",
+        "journal": "Contemporary clinical trials communications",
+        "publication_year": 2026,
+        "hydrated_at": "2026-11-29T17:58:57.411Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "5c655a52aa6830866cc7",
+      "reserved_at": "2026-11-29T17:59:06.980Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43106541",
+      "title": "Neonatal Outcomes Associated with Polysubstance Use in Pregnant Patients Receiving Medication for Opioid Use Disorder.",
+      "doi": "10.1055/a-3017-6833",
+      "source_title": "Neonatal Outcomes Associated with Polysubstance Use in Pregnant Patients Receiving Medication for Opioid Use Disorder.",
+      "abstract": "Opioid use disorder (OUD) in pregnancy is associated with neonatal opioid withdrawal syndrome (NOWS), yet the relationship of polysubstance use (PSU) and NOWS remains unclear. To address this gap, we evaluated the effects of maternal medication for OUD (MOUD) and PSU on the NOW severity and neonatal length of stay (LOS). This was a secondary analysis of a multicenter prospective cohort (2016-2025) including pregnant patients taking medications for OUD (MOUD), patients taking MOUD along with co-exposure of illicit substances (PSU), and unexposed matched controls. NOWS was clinically diagnosed based on confirmed prenatal opioid exposure and characteristic neonatal withdrawal symptoms. Severe NOWS was defined by modified Finnegan scores 24 or failure to meet Eat-Sleep-Console (ESC) criteria. Associations between maternal substance use category and perinatal outcomes were evaluated using Chi-square and Kruskal-Wallis tests as appropriate. Multivariable linear regression adjusted for maternal age, race/ethnicity, mode of delivery, gestational age at delivery and smoking in pregnancy. 126 pregnancies were included. Rates of severe NOWS increased across maternal substance categories (controls 0%, MOUD 39.1%, PSU 54.5%; p<0.001). Additionally, neonatal hospitalization increased across groups [LOS [days] control 2 (1-2), MOUD 6 (3-8.5), PSU 8 (6-13); p<0.001]. Birthweight decreased across groups(p<0.001). These differences persisted after adjustment for maternal smoking. PSU while receiving MOUD was associated with higher rates of severe NOWS, longer neonatal hospitalization and lower birthweight than MOUD alone or unexposed control pregnancies. Our findings highlight the need for enhanced prenatal substance use screening and interventions targeted to OUD and PSU in pregnancy.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106541/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43106541",
+        "doi": "10.1055/a-3017-6833",
+        "journal": "American journal of perinatology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-11-29T17:58:57.412Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "06a19449ce6717acc713",
+      "reserved_at": "2026-11-29T17:59:06.980Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -88449,17 +88601,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 634,
+    "total_reservations": 636,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 159,
+      "4": 161,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 634
+      "SOURCE_VERIFIED": 636
     },
     "batches": [
       {
@@ -88479,7 +88631,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 134,
+        "count": 136,
         "pr_number": null,
         "blocker": null
       }
