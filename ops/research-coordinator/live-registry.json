@@ -88557,6 +88557,159 @@
       "reservation_id": "06a19449ce6717acc713",
       "reserved_at": "2026-11-29T17:59:06.980Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "42716191",
+      "title": "Anesthetic recovery following a midazolam-containing co-induction protocol in horses undergoing total intravenous anesthesia.",
+      "doi": "10.1016/j.jevs.2026.106144",
+      "source_title": "Anesthetic recovery following a midazolam-containing co-induction protocol in horses undergoing total intravenous anesthesia.",
+      "abstract": "Anesthetic recovery is a critical phase in horses under field conditions, and induction protocols may influence recovery quality during total intravenous anesthesia. To compare two anesthetic induction protocols, one including midazolam and the other based solely on xylazine and ketamine, regarding anesthetic induction and recovery quality, total recovery time, and attempts to achieve standing in horses undergoing total intravenous anesthesia. Twelve healthy male horses older than 2 years were randomly assigned to XC (xylazine 1 mg/kg and ketamine 2 mg/kg) or XCM (xylazine 0.5 mg/kg, ketamine 2 mg/kg, and midazolam 0.1 mg/kg). Anesthesia was maintained with continuous guaifenesin, ketamine, and xylazine infusion. Induction and recovery quality, total recovery time, and attempts to achieve standing were evaluated. Induction quality scores were 3.5 (1-4) for XC and 3.5 (2-5) for XCM (P = 0.61). Total recovery time was 80.3 ± 15.5 and 80.2 ± 20.5 min, respectively (P = 0.98). Recovery quality was poorer with XCM on the descriptive scale [2.5 (2-4) vs. 1 (1-1); P = 0.003] and quantitative scale (40.3 ± 11.5 vs. 19.0 ± 3.2; P = 0.002). Attempts to achieve standing were 2 (1-4) with XCM and 1 (1-1) with XC (P = 0.03). Under the conditions studied, XCM was associated with poorer recovery quality and more attempts to achieve standing than XC.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42716191/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "human",
+      "study_design": "Journal Article; Randomized Controlled Trial",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42716191",
+        "doi": "10.1016/j.jevs.2026.106144",
+        "journal": "Journal of equine veterinary science",
+        "publication_year": 2026,
+        "hydrated_at": "2026-11-30T23:28:33.350Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "d9ad2eeac49a0cff4f53",
+      "reserved_at": "2026-11-30T23:28:43.894Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "42686078",
+      "title": "Alpha2 agonist sedation and Yohimbine reversal in stallions: effects on seminal parameters in a controlled crossover study.",
+      "doi": "10.1016/j.jevs.2026.106138",
+      "source_title": "Alpha2 agonist sedation and Yohimbine reversal in stallions: effects on seminal parameters in a controlled crossover study.",
+      "abstract": "Transrectal ultrasonography during stallion andrological examinations often requires sedation, yet the effects of alpha2-agonist protocols and their pharmacological reversal on ejaculate characteristics remain unknown. This study aimed to evaluate whether sedation with xylazine and detomidine followed by yohimbine reversal alters macroscopic, kinetic, or flow-cytometric seminal parameters in stallions. It was hypothesized that the sedation-reversal protocol would not impair seminal quality. Five healthy stallions were assessed in a three-period crossover design, totaling 15 ejaculates per treatment. Subjects received three treatments: CONTROL (saline/saline), GROUP 1 (xylazine + detomidine/yohimbine), and GROUP 2 (saline/yohimbine). Yohimbine alone increased gel-inclusive and gel-free ejaculate volumes (P < 0.05) and reduced sperm concentration per milliliter (P < 0.05), while total sperm count remained unchanged. Sperm kinetics did not differ among treatments. Flow cytometric analyses revealed reductions in plasma membrane stability and mitochondrial membrane potential in GROUP 2 (P < 0.05), whereas mitochondrial superoxide anion generation was unaffected. Post-hoc power analysis indicated power ≥ 80% for flow cytometric variables, but limited power for sperm concentration parameters. Sedation with xylazine and detomidine followed by yohimbine reversal did not alter seminal quality under these conditions. These findings support that sedation with xylazine and detomidine followed by yohimbine reversal did not alter seminal quality under the conditions of this exploratory study, although larger trials are required to evaluate fertility outcomes.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42686078/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42686078",
+        "doi": "10.1016/j.jevs.2026.106138",
+        "journal": "Journal of equine veterinary science",
+        "publication_year": 2026,
+        "hydrated_at": "2026-11-30T23:28:33.350Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "e71fbfb5c4094aa2eb2b",
+      "reserved_at": "2026-11-30T23:28:43.894Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -88601,17 +88754,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 636,
+    "total_reservations": 638,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 161,
+      "4": 163,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 636
+      "SOURCE_VERIFIED": 638
     },
     "batches": [
       {
@@ -88631,7 +88784,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 136,
+        "count": 138,
         "pr_number": null,
         "blocker": null
       }
