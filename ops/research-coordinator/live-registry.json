@@ -88710,6 +88710,160 @@
       "reservation_id": "e71fbfb5c4094aa2eb2b",
       "reserved_at": "2026-11-30T23:28:43.894Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43112931",
+      "title": "Comprehensive Approaches to Screening, Diagnosing, and Managing Substance Use Disorder: A Dual Perspective on Inpatient and Outpatient Care.",
+      "doi": "10.1542/pir.2025-006794",
+      "source_title": "Comprehensive Approaches to Screening, Diagnosing, and Managing Substance Use Disorder: A Dual Perspective on Inpatient and Outpatient Care.",
+      "abstract": "Adolescent substance use care suffers from substantial practice deficits that hinder early detection and effective intervention. In 2023, 31% of eighth graders and 52% of twelfth graders reported lifetime alcohol use, 12% to 31% experimented with cannabis, and 17% to 32% with nicotine vaping. Overdose fatalities among US adolescents surged by 109% between 2019 and 2023, largely driven by illicit fentanyl use. Although the American Academy of Pediatrics recommends annual screening for alcohol, tobacco, and drug use beginning at age 11 years, fewer than half of pediatricians consistently employ validated tools such as the Car, Relax, Alone, Forget, Friends, Trouble model and Screening to Brief Intervention. Insufficient training in brief interventions limits clinicians' ability to engage adolescents effectively. Fragmented electronic health records (EHRs) inhibit seamless transitions across emergency, inpatient, and outpatient settings, while standardized referral pathways for higher-intensity care and pharmacotherapies (eg, buprenorphine for opioid use disorder, naltrexone and acamprosate for alcohol use disorder, nicotine replacement therapy, bupropion, and varenicline for nicotine dependence) remain underutilized owing to regulatory and institutional barriers. Psychosocial treatments are evidence-based but unevenly integrated. Emerging digital therapeutics and contingency management strategies show promise but face implementation challenges. Neurodevelopmental and environmental factors heighten adolescent vulnerability, underscoring the need for developmentally tailored, multidisciplinary approaches. An optimal system would feature routine confidential screening; integrated EHR-driven workflows; equity-focused minor-consent policies; multidisciplinary pharmacologic and behavioral care; and continuous quality-improvement frameworks. Closing these gaps is critical to intercept early substance use, reduce morbidity and mortality, and support long-term recovery.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43112931/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "review",
+      "study_design": "Journal Article; Review",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43112931",
+        "doi": "10.1542/pir.2025-006794",
+        "journal": "Pediatrics in review",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-01T16:17:08.425Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "74b90e17b81263fecc81",
+      "reserved_at": "2026-12-01T16:17:28.624Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "42720725",
+      "title": "Brixadi for Stimulant Use Disorder: Evolving Pharmacologic Considerations and Clinical Implications.",
+      "doi": "10.1007/s12325-026-03772-4",
+      "source_title": "Brixadi for Stimulant Use Disorder: Evolving Pharmacologic Considerations and Clinical Implications.",
+      "abstract": "Substance use disorders are an increasing concern globally, causing a tremendous uptick in public health burden in recent years. Despite the growing attention these disorders receive, there remain no approved pharmacotherapies for stimulant use disorder, thereby contributing a major portion of this burden. This review examines the potential use of Brixadi, an extended-release injectable formulation of the widely used pharmacotherapy buprenorphine, indicated for opioid use disorder, in the treatment of stimulant use disorder. Psychostimulants, including cocaine, methamphetamine, and designer stimulants, all exert their effects by inhibiting or reversing the directionality of the monoamine transporters in the synaptic cleft. Inhibition or reversal of these transporters in the synaptic cleft allows dopamine, serotonin, and norepinephrine to remain in the synapse, which ultimately enhances their activity and contributes to the reinforcement of substance use. The reinforcement loop driven by excess neurotransmitters, particularly dopamine, provides a pharmacotherapeutic target via receptor interactions. Brixadi is an injectable extended-release buprenorphine primarily used to treat opioid use disorder. The extended-release mechanism enables sustained drug-receptor interaction, resulting in stable plasma drug concentrations. Buprenorphine is as a dual-acting agent, a partial μ-opioid receptor (MOR) agonist and a κ-opioid receptor (KOR) antagonist. KOR antagonism modulates symptoms of withdrawal in OUD, including dysphoria, stress, and drug cravings. Therefore, Brixadi's KOR antagonism may offer a promising pharmacologic target for stimulant use disorder recovery by mitigating these negative affective states. Additionally, the bimodal mechanism suggests that Brixadi may be a beneficial pharmacologic candidate for people who suffer from polysubstance use involving opioids and psychostimulants. While there is promise behind these developments, current studies are limited to preclinical trials and have not yet advanced toward clinical trials. However, Brixadi's extended-release profile and potential capability to minimize withdrawal-related dysphoria and stress-induced drug seeking present promise for further clinical investigation.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42720725/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "review",
+      "study_design": "Journal Article; Review",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42720725",
+        "doi": "10.1007/s12325-026-03772-4",
+        "journal": "Advances in therapy",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-01T16:17:08.427Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "8cd1bbd8864bc4c2599c",
+      "reserved_at": "2026-12-01T16:17:28.624Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -88754,17 +88908,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 638,
+    "total_reservations": 640,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 163,
+      "4": 165,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 638
+      "SOURCE_VERIFIED": 640
     },
     "batches": [
       {
@@ -88784,7 +88938,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 138,
+        "count": 140,
         "pr_number": null,
         "blocker": null
       }
