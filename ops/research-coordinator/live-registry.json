@@ -88864,6 +88864,158 @@
       "reservation_id": "8cd1bbd8864bc4c2599c",
       "reserved_at": "2026-12-01T16:17:28.624Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43120671",
+      "title": "Overdose Deaths in Northeast Ohio, 2022-2024: Stimulant Surveillance During Declining Opioid Fatalities.",
+      "doi": "10.1097/PAF.0000000000001195",
+      "source_title": "Overdose Deaths in Northeast Ohio, 2022-2024: Stimulant Surveillance During Declining Opioid Fatalities.",
+      "abstract": "Opioid-related overdose mortality has declined nationally in recent years, raising questions about emerging contributors to fatal overdose. Local variation may be obscured in national analyses, underscoring the need for region-specific investigation. This retrospective cross-sectional analysis examined accidental drug-related overdose deaths from 2022 to 2024 in urban Cuyahoga County, OH (n=727) and rural Ashtabula County, OH (n=89). The analysis compared patterns of fatal overdoses across jurisdictions and demographic groups. Fentanyl was the most frequently detected contributing substance in both counties (Cuyahoga: 84%; Ashtabula: 73%) but declined over the study period. Cocaine was the second most frequently detected substance in Cuyahoga County [407/727 (56%)], whereas methamphetamine was second in Ashtabula County [43/89 (48%)]. Xylazine was detected exclusively with fentanyl, and 81% of nitazene compound detections were coinvolved with fentanyl. In Cuyahoga County, Black decedents had higher odds of cocaine involvement than White decedents (OR: 2.61, 95% CI: 1.88-3.63; P<0.001) and lower odds of methamphetamine involvement (OR: 0.39, 95% CI: 0.24-0.65; P<0.001). Fatal overdose patterns in Northeast Ohio suggest a shift toward a more stimulant-dominated landscape amid declining opioid deaths, with notable variation across geographic and demographic groups. These findings can inform public health intervention and programming planning.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43120671/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43120671",
+        "doi": "10.1097/PAF.0000000000001195",
+        "journal": "The American journal of forensic medicine and pathology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-02T13:59:17.128Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "32e741c23f7bdb062a16",
+      "reserved_at": "2026-12-02T13:59:29.249Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43120678",
+      "title": "A peripherally restricted cannabinoid 1 receptor agonist alleviates pain hypersensitivity without evidence of conditioned reward or reinstatement of opioid drug-seeking.",
+      "doi": "10.1177/02698811261504428",
+      "source_title": "A peripherally restricted cannabinoid 1 receptor agonist alleviates pain hypersensitivity without evidence of conditioned reward or reinstatement of opioid drug-seeking.",
+      "abstract": "Cannabis is increasingly used for pain management, with many patients reporting relief from chronic pain that did not respond to conventional treatments. However, cannabis is also associated with unwanted side effects, including psychomimetic effects and the potential for developing cannabis use disorder. To circumvent the central nervous system effects, we investigated whether a peripherally restricted cannabinoid receptor (CB1) agonist, PrNMI [(4-{2-[-(1E)-1[(4-propylnaphthalen-1-yl)methylidene]-1H-inden-3yl]ethyl}morpholine], attenuated pain hypersensitivity associated with nerve injury and profiled its abuse potential. Mice with chronic constriction injury (CCI) of the sciatic nerve developed mechanical hypersensitivity. Paw withdrawal thresholds were assessed following administration of PrNMI (0.3 and 0.6 mg/kg, i.p.) or vehicle in CCI and sham mice. The conditioned place preference model was used to measure drug-reward to PrNMI (0.6 mg/kg, i.p.) in CCI and sham-injury control animals. We further assessed abuse potential to determine if PrNMI (0.5 mg/kg, i.p.) would reinstate drug-seeking behavior in pain-naïve mice trained to self-administer intravenous fentanyl (10 μg/kg/infusion). PrNMI administration transiently increased paw withdrawal thresholds in mice with CCI-induced allodynia in a dose-dependent manner. PrNMI conditioning did not produce a conditioned place preference in mice with either CCI or sham injury. Mice who had learned to self-administer fentanyl and went through extinction training did not reinstate drug-seeking behavior when administered PrNMI. The systemic CB1 receptor agonist PrNMI demonstrated analgesic benefit in alleviating mechanical allodynia associated with CCI of the sciatic nerve without increasing addiction-related behaviors associated with reward and re-placement of an opioid in non-pain states.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43120678/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43120678",
+        "doi": "10.1177/02698811261504428",
+        "journal": "Journal of psychopharmacology (Oxford, England)",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-02T13:59:17.129Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "012028da8a84a3f77bfa",
+      "reserved_at": "2026-12-02T13:59:29.249Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -88908,17 +89060,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 640,
+    "total_reservations": 642,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 165,
+      "4": 167,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 640
+      "SOURCE_VERIFIED": 642
     },
     "batches": [
       {
@@ -88938,7 +89090,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 140,
+        "count": 142,
         "pr_number": null,
         "blocker": null
       }
