@@ -89016,6 +89016,159 @@
       "reservation_id": "012028da8a84a3f77bfa",
       "reserved_at": "2026-12-02T13:59:29.249Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "42874929",
+      "title": "\"I couldn't even be in my own skin\": Examining the role of withdrawal pain in the treatment journeys of people who use opioids.",
+      "doi": "10.1016/j.josat.2026.210138",
+      "source_title": "\"I couldn't even be in my own skin\": Examining the role of withdrawal pain in the treatment journeys of people who use opioids.",
+      "abstract": "Withdrawal is a common and debilitating experience among people who use opioids (PWUO) yet the role it plays in treatment journeys is under-represented in the literature. The scant literature on withdrawal experiences focuses primarily on illicit opioid use with less attention paid to experiences across a variety of opioid usage, including withdrawal that occurs with medication for opioid use disorder (MOUD). This study examined PWUO's experiences of withdrawal across their treatment journeys to better understand the role of withdrawal in care engagement. We analyzed transcripts from 34 telephone interviews conducted with participants who had an opioid use disorder (OUD) diagnosis. All participants had a clinical encounter in 1 of 4 outpatient addiction medicine clinics in a large integrated health system that serves central and northeast Pennsylvania. Approximately half of the participants were receiving MOUD at the time of the interview. Over half (54%) were female and ages ranged from 22 to 70 years. The interview guide focused on barriers and facilitators to MOUD retention but allowed for participants to share other aspects of their treatment journey. An inductive narrative analysis was conducted, allowing participants' treatment journeys to be examined holistically. Comparison of treatment journeys within and across participants revealed the centrality of the withdrawal experience in treatment decisions. The lived experience of pain and distress was illustrated along with an explication of how withdrawal occurs, including instances of \"forced withdrawal.\" Withdrawal pain influenced decisions both to seek and avoid MOUD, shaping choices regarding MOUD type and whether to taper off MOUD, and the use of other withdrawal management approaches, such as buying MOUD off \"the street.\" Findings support the need for increasing understanding of withdrawal from the perspective of PWUO among healthcare personnel and public health professionals. Underestimating the impact of withdrawal experiences across the treatment continuum may compromise the delivery of effective care, potentially reducing treatment engagement and increasing the likelihood of risky behaviors by PWUO. Future studies should examine the role of individual agency in treatment decisions that may cause withdrawal symptoms as well as experiences of withdrawal with newer clinical practices.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42874929/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42874929",
+        "doi": "10.1016/j.josat.2026.210138",
+        "journal": "Journal of substance use and addiction treatment",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-03T16:41:40.795Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "e2bc245c50e24e51b481",
+      "reserved_at": "2026-12-03T16:41:53.147Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "42640111",
+      "title": "Developing the Dopamine D3 Receptor (D3R) Antagonist, (R)-VK4-116, as a Non-Opioid Medication for the Treatment of Opioid Use Disorder.",
+      "doi": "10.1002/med.70101",
+      "source_title": "Developing the Dopamine D3 Receptor (D3R) Antagonist, (R)-VK4-116, as a Non-Opioid Medication for the Treatment of Opioid Use Disorder.",
+      "abstract": "Opioid use disorder (OUD) remains a major global health challenge, and currently approved treatments (methadone, buprenorphine, and naltrexone) are all opioid receptor-targeting drugs with limitations in access, adherence, stigma, and use in polysubstance use disorders. Because the dopamine D3 receptor (D3R) is enriched in limbic brain regions involved in reward, drug dependence, and impulse control, it has become an attractive target for treating OUD and related substance use disorders. This review first surveys the emerging field of D3R antagonists as non-opioid therapeutics for substance use disorders, including D3R-selective compounds that have advanced into clinical development. We then present VK4-116 as a representative case study of translational progress in this field. Guided by D3R crystal structure-based modeling and medicinal chemistry optimization, VK4-116 was identified as a highly D3R-selective antagonist with favorable brain penetration and in vivo activity. In rodent models, VK4-116 reduced opioid self-administration, drug seeking, withdrawal-induced hyperalgesia, and irritability-like behavior, while enhancing opioid analgesia and reversing cocaine-induced cognitive deficits. The eutomer, (R)-VK4-116, was advanced through preclinical development, including scalable good manufacturing practices-compatible synthesis, formulation optimization to improve oral bioavailability, and investigational new drug-enabling toxicology studies defining toxicity endpoints, the no observed adverse effect level, and a safe clinical starting dose. Together, these findings support clinical evaluation of (R)-VK4-116 and illustrate the therapeutic promise of D3R antagonists for OUD and polysubstance use disorders.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42640111/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "review",
+      "study_design": "Journal Article; Review",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42640111",
+        "doi": "10.1002/med.70101",
+        "journal": "Medicinal research reviews",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-03T16:41:40.795Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "ac7920ce75bb9cd731b2",
+      "reserved_at": "2026-12-03T16:41:53.147Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89060,17 +89213,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 642,
+    "total_reservations": 644,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 167,
+      "4": 169,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 642
+      "SOURCE_VERIFIED": 644
     },
     "batches": [
       {
@@ -89090,7 +89243,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 142,
+        "count": 144,
         "pr_number": null,
         "blocker": null
       }
