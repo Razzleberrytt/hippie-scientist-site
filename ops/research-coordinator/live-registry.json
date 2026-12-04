@@ -89169,6 +89169,158 @@
       "reservation_id": "ac7920ce75bb9cd731b2",
       "reserved_at": "2026-12-03T16:41:53.147Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "42880458",
+      "title": "Co-injections of L-NAC methyl ester reduce the loss of antinociception and prevent the occurrence of hyperalgesia elicited by injections of fentanyl in male rats.",
+      "doi": "10.1016/j.pbb.2026.174286",
+      "source_title": "Co-injections of L-NAC methyl ester reduce the loss of antinociception and prevent the occurrence of hyperalgesia elicited by injections of fentanyl in male rats.",
+      "abstract": "The development of hyperalgesia (i.e., enhanced physical pain and/or psychological distress) during chronic fentanyl use plays a vital role in the continued and accelerated use of this potent synthetic opioid. Numerous biochemical changes in the brain, such as changes in redox status, are thought to contribute to the development of hyperalgesia to fentanyl and other opioids. This study addresses whether the clinically used antioxidant N-acetyl-L-cysteine (L-NAC) and its readily cell-penetrant analogue, L-NAC methyl ester (L-NACme) would affect the progressive loss of antinociception and appearance of hyperalgesia in adult male Sprague Dawley rats. We monitored changes in tail-flick latencies following twice daily co-injections over 5 days (8 AM, 8 PM) of fentanyl (125 μg/kg, IV) + vehicle or L-NAC (500 μmol/kg, IV) or L-NACme (500 μmol/kg, IV) in the rats. The first co-injections of fentanyl + vehicle elicited a long-lasting antinociception, whereas a robust hyperalgesia appeared with co-injections 5 and was even more dramatic following co-injections 6-10. The co-injections of fentanyl + L-NAC partially prevented the loss of antinociception and occurrence of hyperalgesia, and co-injections of fentanyl and L-NACme markedly reduced the loss of antinociception and prevented the appearance of hyperalgesia. This study provides evidence that L-NAC and L-NACme beneficially affect the alterations in pain processing that occurs with sub-chronic administration of fentanyl. The higher efficacy of L-NACme is likely to be due to its greater cell penetrability in brain regions and interaction with intracellular signaling cascades, which may include redox-dependent processes, that mediate fentanyl-induced antinociception and hyperalgesia.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42880458/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42880458",
+        "doi": "10.1016/j.pbb.2026.174286",
+        "journal": "Pharmacology, biochemistry, and behavior",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-04T09:12:32.343Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "1c53127a9f6ff73a5ab2",
+      "reserved_at": "2026-12-04T09:12:43.795Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43130356",
+      "title": "Leveraging buprenorphine's low oral bioavailability for enteral low-dose initiation during critical illness: A case report.",
+      "doi": "10.1093/ajhp/zxag335",
+      "source_title": "Leveraging buprenorphine's low oral bioavailability for enteral low-dose initiation during critical illness: A case report.",
+      "abstract": "Low-dose buprenorphine initiation most commonly uses the sublingual, transdermal, or intravenous routes. Buprenorphine initiation may be hindered by variable availability of these formulations in different settings, institutional policies (eg, preventing division of buprenorphine tablets or films), and patient factors (eg, endotracheal intubation or oral packing preventing transmucosal delivery). When these options are unavailable, leveraging the low oral bioavailability of buprenorphine may provide an alternative strategy for a gradual transition during concurrent treatment with full-agonist opioids. In this case report, an enteral low-dose buprenorphine initiation protocol to facilitate de-escalation of full mu-opioid receptor agonists is described among a patient on veno-venous extracorporeal membrane oxygenation. Delirium with hyperactive features prevented safe transmucosal buprenorphine administration, and a hospital shortage precluded use of intravenous or transdermal buprenorphine. Initiation, dose titration, and attainment of target dosing occurred over 28 hours without precipitated opioid withdrawal. Full mu-opioid receptor agonist use decreased dramatically over the same period, and time spent within the targeted light-sedation range improved. We discuss the role of enteral buprenorphine dose titration during formulation shortages and/or patient-specific factors limiting traditional low-dose initiation routes. The comparative pharmacokinetics of enteral verus other routes of administration are reviewed, and we also discuss why published oral bioavailability estimates should be extrapolated cautiously to direct orogastric administration.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130356/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43130356",
+        "doi": "10.1093/ajhp/zxag335",
+        "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-04T09:12:32.344Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "1de3552d97ed6a5bf906",
+      "reserved_at": "2026-12-04T09:12:43.795Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89213,17 +89365,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 644,
+    "total_reservations": 646,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 169,
+      "4": 171,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 644
+      "SOURCE_VERIFIED": 646
     },
     "batches": [
       {
@@ -89243,7 +89395,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 144,
+        "count": 146,
         "pr_number": null,
         "blocker": null
       }
