@@ -36,5 +36,7 @@
       "blocker": null
     }
   ],
-  "incidents": []
+  "incidents": [],
+  "generated_at": "2026-12-04T07:51:16.024Z",
+  "research_only": true
 }
