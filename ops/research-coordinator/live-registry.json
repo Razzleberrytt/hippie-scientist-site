@@ -89321,6 +89321,158 @@
       "reservation_id": "1de3552d97ed6a5bf906",
       "reserved_at": "2026-12-04T09:12:43.795Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43126188",
+      "title": "Improving the Equity of Postnatal Toxicology Testing in the Newborn Nursery.",
+      "doi": "10.1542/peds.2026-076452",
+      "source_title": "Improving the Equity of Postnatal Toxicology Testing in the Newborn Nursery.",
+      "abstract": "Professional organizations recommend that all infant-parent dyads be screened equitably for prenatal substance exposure, but approaches vary. We aimed to obtain newborn toxicology testing (TOX) when it would impact patient care while ensuring that this workflow did not drive disproportionate testing across demographic groups and did not impede the care of infants with neonatal opioid withdrawal syndrome (NOWS). Baseline data included infants admitted to the newborn nursery (NBN) from January 1, 2019, to June 30, 2021. The intervention period included 6 Plan, Do, Study, Act cycles implemented from July 1, 2021, to December 31, 2024. Primary outcome and process measures were plotted on P charts, and balancing measures were monitored using U charts. The baseline period included 6545 infants, and the intervention period included 10 848 infants. During the baseline period, newborn TOX was obtained from 8% of all infants, 4% of infants born to a white birth parent, and 18% of infants born to a Black birth parent. By project end, TOX use decreased to 0.3% for all infants, infants born to white birth parents, and infants born to Black birth parents. Impactful changes included removing prenatal cannabinoid exposure and limited prenatal care as indications for TOX. Newborn TOX rates remained 0.3% with implementation of umbilical cord (UC) testing and universal standardized substance screening documentation. No change in Eat, Sleep, Console use was detected. We improved newborn TOX by removing low-yield indications for newborn TOX, adopting UC testing, and standardizing universal prenatal screening documentation, thereby avoiding disproportionate testing across population subgroups and not impairing management of NOWS.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126188/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43126188",
+        "doi": "10.1542/peds.2026-076452",
+        "journal": "Pediatrics",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-04T18:09:28.557Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "4827ce9b97e402e9393a",
+      "reserved_at": "2026-12-04T18:09:40.771Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43126282",
+      "title": "Naloxone administration disrupts paced mating behavior in naive female rats, with minimal effects in experienced female rats.",
+      "doi": "10.1016/j.pbb.2026.174299",
+      "source_title": "Naloxone administration disrupts paced mating behavior in naive female rats, with minimal effects in experienced female rats.",
+      "abstract": "As female rats gain sexual experience, approach behaviors increase and withdrawal behaviors decrease. The underlying neural mechanisms involved in experience-enhanced paced mating behavior are unknown but because opioid receptors are linked to displays of sexual behavior in female rats, we tested whether the opioid receptor antagonist naloxone would interfere with acquisition and display of paced mating in female rats. In Experiment 1, ovariectomized, hormone-primed, sexually naive female rats received 4 mg/kg naloxone or saline immediately before four 15-intromission tests of paced mating. Naloxone-treated rats had longer contact-return latencies to intromission and ejaculation, had longer inter-intromission intervals, spent less time with the male, had longer test durations, and were less active than rats receiving saline. During a fifth, drug-free test of paced mating behavior, rats previously treated with naloxone exhibited significantly longer contact-return latency to intromission, but no other differences. In Experiment 2, a repeated-measures design was used to compare paced mating behavior after saline or 4 mg/kg naloxone in ovariectomized, hormone-primed, sexually experienced female rats. Sexually experienced rats had longer contact-return latency to ejaculation, lower rates of exit after mounts, and were less active when receiving naloxone than saline. The findings are consistent with the idea that the opioid system changes as a function of sexual experience, which contributes to the differences in paced mating behavior observed between sexually experienced and naive female rats.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126282/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43126282",
+        "doi": "10.1016/j.pbb.2026.174299",
+        "journal": "Pharmacology, biochemistry, and behavior",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-04T18:09:28.558Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "f114cebe80acf55e2ad0",
+      "reserved_at": "2026-12-04T18:09:40.771Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89365,17 +89517,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 646,
+    "total_reservations": 648,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 171,
+      "4": 173,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 646
+      "SOURCE_VERIFIED": 648
     },
     "batches": [
       {
@@ -89395,7 +89547,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 146,
+        "count": 148,
         "pr_number": null,
         "blocker": null
       }
