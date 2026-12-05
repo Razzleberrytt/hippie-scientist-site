@@ -89777,6 +89777,159 @@
       "reservation_id": "5dbb8727dae455a58c77",
       "reserved_at": "2026-12-05T09:15:01.787Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43139815",
+      "title": "Management of neonatal iatrogenic withdrawal syndrome: findings from a global survey.",
+      "doi": "10.1038/s41390-026-05716-8",
+      "source_title": "Management of neonatal iatrogenic withdrawal syndrome: findings from a global survey.",
+      "abstract": "This study provides a global overview of neonatal iatrogenic withdrawal syndrome (IWS) prevention, assessment, and management practices reported by neonatal intensive care units (NICUs), stratified by sociodemographic index (SDI), continent, and NICU level of care. Secondary analysis of a 2022 international cross-sectional survey disseminated through scientific societies, mailing lists, and social media. After duplicate removal, 924 responses from individual units in 98 countries across seven continents were analyzed. Fewer than half of units (43%) had formal weaning protocols. Use of the withdrawal assessment tool was low in 46.8% of units and high in 18.8%; the Finnegan tool was the most common (71.1%). Opioid rotation (switching opioids or converting a short-acting infusion to a longer-acting agent) was used in low in 68.1% of units. Additional/rescue medications to prevent or treat withdrawal, beyond simple tapering, were infrequent ( < 20%) in 49.9% of units; morphine (44.5%), clonidine (24.4%), and methadone (23.3%) predominated. High assessment-tool use occurred in 28.8% of high-SDI versus 5.0% of low/low-middle-SDI units. Europe showed the most structured practices, Africa and Asia the least. Complex units more often reported guidelines, tools, and treatment (p < 0.05). Neonatal IWS management shows marked global heterogeneity, highlighting the need for standardized, IWS-specific strategies. This global survey on neonatal IWS management shows that less than half of NICUs use formal weaning protocols. Withdrawal assessment tools are rarely used, and there is significant variability in pharmacological treatments. The most commonly used instrument is the Finnegan tool, originally designed for NOWS rather than IWS, highlighting the lack of validated, neonatal IWS-specific assessment options. This study provides unique global data on neonatal IWS practices across 924 NICUs, categorized by SDI, continent, and NICU level of care. It shows that management varies by income level and unit complexity, and that current practices are largely extrapolated from NOWS and pediatric data rather than from neonatal-specific evidence. These findings create a benchmark for international comparison and emphasize the immediate need to develop and validate assessment tools, treatment strategies, and guidelines specific to neonatal IWS. This will lay the groundwork for future research aimed at standardizing care across various healthcare environments.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139815/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43139815",
+        "doi": "10.1038/s41390-026-05716-8",
+        "journal": "Pediatric research",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T18:11:45.082Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "439aaddd540875ec9aae",
+      "reserved_at": "2026-12-05T18:11:54.629Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43118395",
+      "title": "Navigating Fentanyl With the Community Use and Testing Study: Protocol for a Cohort Study.",
+      "doi": "10.2196/98898",
+      "source_title": "Navigating Fentanyl With the Community Use and Testing Study: Protocol for a Cohort Study.",
+      "abstract": "The United States drug supply rapidly fluctuates and is increasingly dominated by synthetic substances such as illicitly manufactured fentanyl (IMF). IMF elevates overdose risk and complicates treatment induction and retention, limiting options for patients with opioid use disorder and prompting adaptations to medications for opioid use disorder (MOUD), including injectable formulations and altered dosing protocols. Community drug checking is a promising emerging intervention that reveals drug supply composition, engages people who use drugs in health education, and generates actionable data. However, the utility of drug-checking data for epidemiologic research and clinical MOUD decision-making remains unexamined. The Community Use and Testing Study (CUTS) investigates how the presence, form, and potency of IMF in the illicit drug supply influence ongoing substance use, overdose risk, and the clinical severity of health consequences, and how IMF and novel adulterants impact MOUD uptake and treatment experiences. CUTS is a prospective, observational longitudinal cohort of 600 people who use drugs in Rhode Island, United States, who use drug-checking services; participants are followed for 18 months. Self-reported behavioral assessments are paired with chemical drug sample analyses and linked to clinical and administrative records to provide insights into drug use, overdose, treatment, and other health impacts of ongoing exposure to the evolving drug supply, as well as the effects of drug checking on these outcomes. We will estimate IMF's characteristics and health effects, especially its effects on MOUD uptake. Longitudinal analyses will consider which drug supply factors impact the incidence of MOUD induction problems, precipitated withdrawal, and successful engagement in MOUD care. Multivariate regression, survival analysis, latent class and transition analyses, repeated measures analyses, as well as growth mixture models, are planned to conduct hypothesis-driven analyses. Additionally, cross-sectional surveys and focus groups will assess clinicians' perceptions of drug checking alongside barriers, facilitators, and clinical innovations in MOUD induction. Funded by the National Institute on Drug Abuse (UG3DA056881/UH3DA056881) in September 2022, the study runs through December 2027. Cohort enrollment (N=600) concluded in March 2026, with 1312 drug-checking samples tested in real time (including 552 laboratory-analyzed samples). Follow-up assessments will conclude in September 2027, with 575 follow-ups completed across 355 participants to date. Clinician surveys and focus groups will finish by December 2026. Data analyses are ongoing, with publication timelines forthcoming. CUTS findings will inform targeted prevention and clinical interventions in fentanyl-endemic regions, establish the clinical and epidemiologic utility of drug checking, and identify supply-related factors influencing poor MOUD treatment experience and retention.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118395/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "human",
+      "study_design": "Clinical Trial Protocol; Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Clinical Trial Protocol",
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43118395",
+        "doi": "10.2196/98898",
+        "journal": "JMIR research protocols",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T18:11:45.082Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "fff0780ce9212e90d56d",
+      "reserved_at": "2026-12-05T18:11:54.629Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89821,17 +89974,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 652,
+    "total_reservations": 654,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 177,
+      "4": 179,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 652
+      "SOURCE_VERIFIED": 654
     },
     "batches": [
       {
@@ -89851,7 +90004,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 152,
+        "count": 154,
         "pr_number": null,
         "blocker": null
       }
