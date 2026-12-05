@@ -89473,6 +89473,158 @@
       "reservation_id": "f114cebe80acf55e2ad0",
       "reserved_at": "2026-12-04T18:09:40.771Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43126234",
+      "title": "ZNF263-dependent KDM5A/ADAM19 signaling is associated with neuroinflammation and reward memory persistence.",
+      "doi": "10.1016/j.phrs.2026.109802",
+      "source_title": "ZNF263-dependent KDM5A/ADAM19 signaling is associated with neuroinflammation and reward memory persistence.",
+      "abstract": "Opioid addiction is sustained by persistent maladaptive reward memories, yet the molecular links between transcriptional reprogramming and neuroinflammation in the medial prefrontal cortex (mPFC) during withdrawal remain elusive. Here, we identify lysine demethylase 5A (KDM5A) as a key regulator of morphine reward memory persistence and delineate a microglial signaling axis in the mouse mPFC. Using a morphine conditioned place preference (CPP) model, we found that KDM5A was specifically downregulated in the mPFC during early withdrawal. Integrated CUT&Tag and RNA-sequencing revealed genome-wide, region-specific redistribution of KDM5A chromatin binding, and pinpointed Adam19 as a direct downstream target repressed by KDM5A following morphine exposure. Mechanistically, transcription factor ZNF263 binds sequence-specifically to an intronic region of Adam19 and recruits KDM5A to form a repressive complex. Morphine enhances the KDM5A-ZNF263 interaction, strengthening Adam19 repression via a non-canonical mechanism independent of local H3K4me3 demethylation. We further confirmed that ADAM19 is predominantly expressed in mPFC microglia. In vivo, microglia-predominant knockdown of Znf263 reduced KDM5A occupancy at the Adam19 intronic region, increased Adam19 expression, and attenuated CPP persistence and pro-inflammatory cytokine elevation at withdrawal day 3 without affecting initial CPP acquisition, co-knockdown of Adam19 abolished these effects. Conversely, microglia-predominant ADAM19 overexpression did not affect initial CPP acquisition, but significantly attenuated reward memory persistence, accelerated extinction, and suppressed morphine-primed reinstatement. These effects were accompanied by reduced microglial activation and lower levels of pro-inflammatory cytokines TNF-α and IL-1β. ADAM19 exerts these effects through its protease activity to promote neuregulin 1 (NRG1) shedding and activate the neuroprotective NRG1-ErbB4 anti-inflammatory pathway. Our findings define a KDM5A/ZNF263/ADAM19/NRG1-ErbB4 axis in mPFC microglia that connects morphine-induced transcriptional changes to neuroinflammation and reward memory maintenance, suggesting potential therapeutic targets for disrupting opioid-associated memories.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126234/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43126234",
+        "doi": "10.1016/j.phrs.2026.109802",
+        "journal": "Pharmacological research",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T01:05:17.830Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "ca110727a1e83cdafb3e",
+      "reserved_at": "2026-12-05T01:05:26.107Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43125603",
+      "title": "Urinary Bladder Function in Sedated Rats Under Pharmacological and Physical Stimulation.",
+      "doi": "10.1152/ajprenal.90060.2026",
+      "source_title": "Urinary Bladder Function in Sedated Rats Under Pharmacological and Physical Stimulation.",
+      "abstract": "Understanding how different stimuli and anesthetic regimens modulate lower urinary tract (LUT) function is essential for developing translationally relevant preclinical models of voiding disorders. Thirty-five anesthetized female Wistar rats underwent repeated continuous-fill cystometry to compare, under identical conditions, the effects of five stimuli: cold saline (CS), acetic acid (AA), formalin (FML), intramuscular carbachol (CCH), and intravenous naloxone (NLX), on cystometric and external urethral sphincter (EUS) EMG parameters. A separate cohort received brief sevoflurane induction before ketamine/xylazine maintenance anesthesia to assess carry-over effects on bladder function. Group differences were assessed using linear mixed-effects models. CS induced an acute guarding-like rise in tonic EUS activity during infusion, with more frequent, lower-pressure voids. AA and FML produced immediate reductions in sphincter EMG amplitude, with a large increase in leak volume after AA only. CCH elicited dose-dependent facilitation of bladder drive with fragmented, high-frequency, low-amplitude voids. NLX acutely enhanced voiding drive and peak pressure, with more frequent, smaller voids. Sevoflurane pre-induction increased voided volume at the start of the session, a difference that narrowed over the following cystometries. Each stimulus perturbs a distinct level of LUT control, enabling emulation of clinically relevant conditions such as bladder overactivity, incontinence-like leakage, irritative cystitis, and dysfunctional voiding, which can be valuable for preclinical device evaluation.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125603/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43125603",
+        "doi": "10.1152/ajprenal.90060.2026",
+        "journal": "American journal of physiology. Renal physiology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T01:05:17.830Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "0f7bb5d9c2829f521621",
+      "reserved_at": "2026-12-05T01:05:26.107Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89517,17 +89669,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 648,
+    "total_reservations": 650,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 173,
+      "4": 175,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 648
+      "SOURCE_VERIFIED": 650
     },
     "batches": [
       {
@@ -89547,7 +89699,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 148,
+        "count": 150,
         "pr_number": null,
         "blocker": null
       }
