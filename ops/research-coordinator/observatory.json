@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "active_batch_id": "rolling-0003",
-  "total_reservations": 650,
+  "total_reservations": 652,
   "by_lane": {
     "1": 76,
     "2": 120,
     "3": 54,
-    "4": 175,
+    "4": 177,
     "5": 225
   },
   "by_state": {
     "RELEASED": 500,
-    "SOURCE_VERIFIED": 650
+    "SOURCE_VERIFIED": 652
   },
   "batches": [
     {
@@ -31,12 +31,12 @@
     {
       "id": "rolling-0003",
       "state": "ACTIVE",
-      "count": 150,
+      "count": 152,
       "pr_number": null,
       "blocker": null
     }
   ],
   "incidents": [],
-  "generated_at": "2026-12-05T07:36:37.814Z",
+  "generated_at": "2026-12-05T09:15:24.783Z",
   "research_only": true
 }
