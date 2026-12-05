@@ -89625,6 +89625,158 @@
       "reservation_id": "0f7bb5d9c2829f521621",
       "reserved_at": "2026-12-05T01:05:26.107Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43120051",
+      "title": "Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability.",
+      "doi": "10.1038/s41380-026-03973-x",
+      "source_title": "Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability.",
+      "abstract": "The opioid crisis, driven largely by fentanyl, creates an urgent need to define molecular mechanisms underlying relapse and the therapeutic actions of frontline medications like buprenorphine (BUP). We profiled dorsomedial prefrontal cortex (dmPFC) transcriptomes after relapse testing during protracted withdrawal in rats that underwent extended, intermittent-access fentanyl self-administration and received BUP or vehicle during withdrawal. We identified 555 candidate relapse-associated genes (Fentanyl + VEH vs. Saline) (nominal p < 0.05); none survived FDR correction (q ≤ 0.10). To test whether the relapse signal reflected coordinated, sub-threshold transcriptional shifts rather than single-gene drivers, we applied rank-based gene set enrichment analysis (GSEA) to the full Wald-ranked transcriptome. GSEA identified FDR-significant (q < 0.05) dysregulation of nervous-system pathways in this contrast, including a neuron-centric suppression of synaptic plasticity signaling alongside upregulation of neuroimmune and vascular remodeling pathways in glia and endothelial cells. BUP treatment during withdrawal markedly attenuated extinction responding and blocked cue-induced reinstatement and was accompanied by bidirectional reversal of 103 relapse-associated genes, including restoration of neuronal signaling targets and immune-resolving programs. BUP also engaged a broader, distinct treatment-associated transcriptional program (1711 genes), consistent with remodeling of cellular resilience and barrier-related networks. A fentanyl-persistent, relapse-independent set (409 genes) enriched for immediate early genes and MAPK pathways remained dysregulated despite behavioral protection, indicating that normalization of relapse-linked programs can occur alongside persistent activity-dependent transcriptional engagement. These results define fentanyl relapse as a multi-cellular network phenotype and identify transcriptomic targets through which BUP may restore behavioral control in opioid use disorder.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43120051/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43120051",
+        "doi": "10.1038/s41380-026-03973-x",
+        "journal": "Molecular psychiatry",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T09:14:54.579Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "7fba9b1b83f55dfbc870",
+      "reserved_at": "2026-12-05T09:15:01.787Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43118442",
+      "title": "Oral naltrexone as an adjunct to naloxone in acute opioid poisoning: a retrospective case series.",
+      "doi": "10.1080/15563650.2026.2767208",
+      "source_title": "Oral naltrexone as an adjunct to naloxone in acute opioid poisoning: a retrospective case series.",
+      "abstract": "Naloxone is a short-acting opioid antagonist that may require repeated dosing after long-acting opioid toxicity. Oral naltrexone is a long-acting opioid antagonist that may prevent recurrent opioid toxicity in selected patients without opioid dependence. We aim to describe the use of oral naltrexone in acute opioid toxicity and its association with naloxone infusion requirements. Retrospective case series of patients receiving oral naltrexone for suspected acute opioid toxicity between 2019 and 2025, identified by searching a prospectively maintained toxicology database with outcome data extracted from medical records. Twelve patients were identified (median age 36 years; 10 males), including one paediatric patient. All received naloxone before naltrexone. Six patients received naloxone infusions before naltrexone; infusions were discontinued a median of three hours (range 1-4 hours) after administration. Five patients had been accepted to high dependency unit (intermediate-care) because of anticipated ongoing naloxone infusion; four subsequently avoided admission. No patient developed recurrent opioid toxicity or precipitated opioid withdrawal during their admission. Oral naltrexone may facilitate early cessation of naloxone infusions in carefully selected patients without opioid dependence. Oral naltrexone may be useful in selected patients with acute opioid toxicity who are not opioid dependent; prospective studies are needed.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118442/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43118442",
+        "doi": "10.1080/15563650.2026.2767208",
+        "journal": "Clinical toxicology (Philadelphia, Pa.)",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-05T09:14:54.579Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "5dbb8727dae455a58c77",
+      "reserved_at": "2026-12-05T09:15:01.787Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89669,17 +89821,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 650,
+    "total_reservations": 652,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 175,
+      "4": 177,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 650
+      "SOURCE_VERIFIED": 652
     },
     "batches": [
       {
@@ -89699,7 +89851,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 150,
+        "count": 152,
         "pr_number": null,
         "blocker": null
       }
