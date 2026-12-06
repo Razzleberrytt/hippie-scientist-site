@@ -89930,6 +89930,159 @@
       "reservation_id": "fff0780ce9212e90d56d",
       "reserved_at": "2026-12-05T18:11:54.629Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43142485",
+      "title": "CRISPR activation of endogenous HMOX1 ameliorates warm renal ischemia-reperfusion injury by attenuating oxidative stress and modulating the NRF2 antioxidant axis.",
+      "doi": "10.1007/s11033-026-13030-z",
+      "source_title": "CRISPR activation of endogenous HMOX1 ameliorates warm renal ischemia-reperfusion injury by attenuating oxidative stress and modulating the NRF2 antioxidant axis.",
+      "abstract": "Renal ischemia-reperfusion injury (IRI) is an inevitable complication of kidney transplantation that contributes to delayed graft function and acute rejection. Heme Oxygenase-1 (HO-1), encoded by HMOX1, is a key cytoprotective mediator of the NRF2 antioxidant pathway. We evaluated whether CRISPR/Cas9-mediated transcriptional activation (CRISPRa) of HMOX1 could mitigate renal IRI. HK-2 cells underwent HMOX1 knockout or CRISPRa-mediated activation before hypoxia/reoxygenation. ROS, apoptosis, and DNA damage were assessed. In vivo, C57BL/6J mice received AAV9-delivered CRISPRa-HMOX1 before in situ warm renal ischemia-reperfusion injury (unilateral clamping with contralateral nephrectomy). Renal function, histopathology, antioxidant signaling, and inflammatory cytokines were evaluated. HMOX1 knockout increased ROS production and apoptosis (p < 0.001), whereas CRISPRa enhanced NRF2 signaling, upregulated NQO1 and GCLM, reduced DNA damage, and improved cell survival. In vivo, CRISPRa significantly improved renal function, reduced tubular injury, suppressed TNF-α, IL-6, and MCP-1, and increased IL-10. In conclusion, targeted CRISPRa-mediated transactivation of endogenous HMOX1 confers potent cytoprotection against renal ischemic injury, presenting a viable epigenetic strategy to mitigate acute tubular necrosis.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142485/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43142485",
+        "doi": "10.1007/s11033-026-13030-z",
+        "journal": "Molecular biology reports",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-06T07:50:45.604Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "3e150adcfd3377c27f34",
+      "reserved_at": "2026-12-06T07:50:54.336Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43142405",
+      "title": "Ibogaine and noribogaine in addiction medicine: a quantitative appraisal of human clinical evidence, safety and proposed minimum design standards for future ibogaine and noribogaine trials.",
+      "doi": "10.1007/s00228-026-04241-1",
+      "source_title": "Ibogaine and noribogaine in addiction medicine: a quantitative appraisal of human clinical evidence, safety and proposed minimum design standards for future ibogaine and noribogaine trials.",
+      "abstract": "Ibogaine, an indole alkaloid from Tabernanthe iboga, and its metabolite noribogaine attract interest because small human studies repeatedly describe rapid attenuation of opioid withdrawal and craving, alongside a reproducible cardiac hazard and temporally associated deaths. We critically appraise human ibogaine and noribogaine evidence identified through 3 August 2026, distinguishing cohort families from repeated publications. This structured narrative review integrated human clinical, pharmacokinetic and safety evidence with separately identified registry and other public information. Sources included PubMed/MEDLINE, journal platforms, reference lists, ClinicalTrials.gov, the UK Health Research Authority, FDA materials and WHO and UNODC reports. Selected proportions were described with exact Clopper-Pearson confidence intervals, which quantify binomial sampling uncertainty only. Meta-analysis was not undertaken because of cohort overlap, heterogeneity, limited comparators and incomplete follow-up. Evidence is dominated by small uncontrolled cohorts, retrospective reports, surveys and case studies. The most consistent signal is rapid reduction in opioid withdrawal and craving: 15 of 30 participants in one prospective cohort reported no opioid use at one month (50.0%; exact 95% CI 31.3-68.7%), and a 50-person detoxification cohort reported no objective withdrawal at 48 h in 78%. Durable abstinence and mortality benefit remain unproven. Cardiac risk is real: 7 of 14 monitored participants exceeded QTcF 500 ms (50.0%; 23.0-77.0%). Formal development has accelerated, including a completed phase 1/2a ibogaine study and a 55-person repeated-dose noribogaine study showing rhythm changes above 20 mg/day. Repeated observations suggest a possible acute opioid-withdrawal and craving signal, but neither compound has established durable efficacy or a favorable comparative benefit-risk balance. Established treatments and improved access remain priorities. Further investigation should be selective and contingent on a defined unmet clinical need, feasible safety safeguards and a design capable of demonstrating added patient-important benefit.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43142405/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "review",
+      "study_design": "Journal Article; Review",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43142405",
+        "doi": "10.1007/s00228-026-04241-1",
+        "journal": "European journal of clinical pharmacology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-06T07:50:45.605Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "384e0fd79f12678bda72",
+      "reserved_at": "2026-12-06T07:50:54.336Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -89974,17 +90127,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 654,
+    "total_reservations": 656,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 179,
+      "4": 181,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 654
+      "SOURCE_VERIFIED": 656
     },
     "batches": [
       {
@@ -90004,7 +90157,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 154,
+        "count": 156,
         "pr_number": null,
         "blocker": null
       }
