@@ -90083,6 +90083,158 @@
       "reservation_id": "384e0fd79f12678bda72",
       "reserved_at": "2026-12-06T07:50:54.336Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43149280",
+      "title": "Dose By Design: Comparing the Clinical Utility of Low-Dose and Standard Buprenorphine Initiation in a Community Hospital.",
+      "doi": "10.1080/15360288.2026.2774276",
+      "source_title": "Dose By Design: Comparing the Clinical Utility of Low-Dose and Standard Buprenorphine Initiation in a Community Hospital.",
+      "abstract": "In response to the rapidly evolving opioid epidemic, buprenorphine initiation methods have expanded from the 2020 ASAM guideline recommendations to include high and low-dose strategies. The low-dose initiation strategy was developed to minimize precipitated withdrawal. The objective of this single-center, retrospective cohort study was to compare low-dose buprenorphine initiation (LDBI) with standard buprenorphine initiation among hospitalized patients experiencing illicit fentanyl withdrawal. Thirty-four patients (18 LDBI and 16 standard) were enrolled. The primary outcome was successful buprenorphine initiation, defined as receiving at least 8 mg/day of buprenorphine with a Clinical Opiate Withdrawal Score of 12 or less, or no subjective reports of withdrawal throughout initiation. More patients in the LDBI arm successfully completed initiation compared with the standard arm (9 [50%] vs. 3 [18.8%], p = 0.08). Standard initiation was associated with significantly higher odds of precipitated withdrawal (OR 5.7, 95% CI 1.31-25.05). LDBI patients had longer hospital stays, but a lower rate of patient-directed discharges and higher rates of buprenorphine prescribing at discharge and within 30 days. These findings support LDBI as a feasible and well-tolerated alternative to standard initiation for inpatient management of OUD in patients using illicit fentanyl.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149280/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43149280",
+        "doi": "10.1080/15360288.2026.2774276",
+        "journal": "Journal of pain & palliative care pharmacotherapy",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-08T08:19:25.601Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "2fe14227b528389c41d0",
+      "reserved_at": "2026-12-08T08:19:37.062Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43147603",
+      "title": "Toward an understanding of 7-hydroxymitragynine (7-OH) products: Initial characterization of use patterns and consumer perceptions.",
+      "doi": "10.1037/pha0000870",
+      "source_title": "Toward an understanding of 7-hydroxymitragynine (7-OH) products: Initial characterization of use patterns and consumer perceptions.",
+      "abstract": "Kratom has been used in the United States for decades. Unlike kratom's primary alkaloid, mitragynine, which acts across serotonergic, dopaminergic, adrenergic, and opioid receptors, its active metabolite, 7-hydroxymitragynine (7-OH), is a highly selective mu-opioid receptor agonist present only in trace amounts in natural kratom. Recently, semisynthetic 7-OH products have entered the U.S. market with minimal regulatory oversight. Consumers of these higher potency derivatives remain largely uncharacterized. Between March and May 2025, we conducted an online survey of U.S. adults reporting lifetime 7-OH use. We assessed Diagnostic and Statistical Manual of Mental Disorders, fifth edition substance use disorder symptoms associated with 7-OH consumption (<100 vs. ≥100 lifetime uses) and compared 7-OH-related substance use disorder symptoms with those attributed to kratom. The sample included 277 respondents (Mage = 39.9 years; 89.9% White; 75.5% male). Participants reported dosing 7-OH an average of 3.23 times per day (19.0 times per week), with peak effects occurring approximately 26 min postdose. Over 70% perceived 7-OH as both \"habit-forming\" and \"beneficial.\" Use as a substitute for alcohol (6.5%-13.3%) was more common than use for relief of opioid withdrawal (4.0%-4.3%). Few reported using 7-OH as an opioid replacement; however, 17.1%-28.1% reported substituting 7-OH for kratom. Most supported continued legality of 7-OH. Overall, 65.5% met Diagnostic and Statistical Manual of Mental Disorders, fifth edition criteria for 7-OH substance use disorder. Clinicians should distinguish between 7-OH and kratom, as their risk-benefit profiles may differ. Assessment should consider patient-level motivations and patterns of use. In the absence of controlled human laboratory data, safety monitoring remains largely consumer-driven. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147603/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43147603",
+        "doi": "10.1037/pha0000870",
+        "journal": "Experimental and clinical psychopharmacology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-08T08:19:25.601Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "85c8b8efb7e4cfd0e3e4",
+      "reserved_at": "2026-12-08T08:19:37.062Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90127,17 +90279,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 656,
+    "total_reservations": 658,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 181,
+      "4": 183,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 656
+      "SOURCE_VERIFIED": 658
     },
     "batches": [
       {
@@ -90157,7 +90309,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 156,
+        "count": 158,
         "pr_number": null,
         "blocker": null
       }
