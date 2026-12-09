@@ -90235,6 +90235,159 @@
       "reservation_id": "85c8b8efb7e4cfd0e3e4",
       "reserved_at": "2026-12-08T08:19:37.062Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "42076924",
+      "title": "Dexmedetomidine infusions improve cardiovascular and renal function in anaesthetised, experimentally endotoxaemic horses.",
+      "doi": "10.1002/evj.70173",
+      "source_title": "Dexmedetomidine infusions improve cardiovascular and renal function in anaesthetised, experimentally endotoxaemic horses.",
+      "abstract": "Dexmedetomidine infusions are beneficial in anaesthetised endotoxaemic horses when administered concurrent to endotoxin, but post-conditioning effects are unknown. To evaluate whether a dexmedetomidine infusion is beneficial in horses administered Escherichia coli O55:B5 lipopolysaccharides (LPS) endotoxin prior to anaesthesia. Randomised controlled in vivo experiment. Ten systemically healthy horses were instrumented for acquisition of cardiac index (CI) using thermodilution. Horses received IV LPS (0.1 μg/kg bwt) immediately prior to anesthesia. Horses received IV xylazine (control, LPS; n = 5) or dexmedetomidine (treatment, LPS-Dex; n = 5), followed by IV ketamine and midazolam and sevoflurane in oxygen. In LPS-Dex, dexmedetomidine (1.75 μg/kg bwt/h IV) was administered and target end-tidal sevoflurane concentration was reduced (1.8% vs. 3% LPS). Cardiopulmonary function, acid-base, cytokine, and creatinine values were assessed every 30 min for 180 min. Data were compared between groups using mixed model analysis (p < 0.05). Mean ± standard deviation CI was significantly higher in LPS-Dex at 30 and 60 min (57.9 ± 15.6 mL/min/kg bwt versus 43.1 ± 9.4, 30 min, p = 0.03; 60.2 ± 11.8 mL/min/kg bwt versus 38.9 ± 11.2, 60 min, p = 0.003). Creatinine was elevated and significantly higher in LPS from 90 min onward but remained normal in LPS-Dex throughout (201 ± 38 μmol/L versus 124 ± 26, 180 min, p = 0.003). Significantly improved base excess values were seen in LPS-Dex at 150 and 180 min (2.9 ± 2 mmol/L versus 0.6 ± 1, 150 min, p = 0.03; 3.4 ± 1.96 mmol/L versus 0.6 ± 1.41, 180 min, p = 0.01). Cytokine concentrations were similar between groups. The experimental protocol is not representative of all surgical colics. Dexmedetomidine infusion and concurrent reduction in inhalant anaesthetic could benefit anaesthetic management of horses even when endotoxaemia is already present.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42076924/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "human",
+      "study_design": "Journal Article; Randomized Controlled Trial",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42076924",
+        "doi": "10.1002/evj.70173",
+        "journal": "Equine veterinary journal",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-09T21:24:07.349Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "ddd07ac4887bbb3bafaf",
+      "reserved_at": "2026-12-09T21:24:18.606Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43158079",
+      "title": "Direct-to-Inject Buprenorphine Initiation in Patients With Recent Methadone Use: A Retrospective Case Series.",
+      "doi": "10.1177/29767342261508300",
+      "source_title": "Direct-to-Inject Buprenorphine Initiation in Patients With Recent Methadone Use: A Retrospective Case Series.",
+      "abstract": "Direct-to-inject (DTI) buprenorphine is a promising initiation strategy for opioid use disorder treatment. However, patients with recent methadone use have often been excluded from these studies. This case series systematically examines DTI initiation in patients with recent methadone exposure in low-barrier outpatient settings. We conducted a retrospective chart review of DTI buprenorphine initiations in patients with recent methadone use across outpatient safety-net clinics, from March 1, 2024 through March 31, 2026. All sites offered both 2- and 3-injection DTI protocols. We classified patients into 3 levels of methadone exposure: (1) patients who had taken methadone only in the 8 to 14 days prior to DTI, (2) 1 to 2 doses of methadone in the week before DTI, and (3) 3 or more doses in the week before DTI. We assessed withdrawal severity and retention on buprenorphine. There were 28 patients who underwent DTI with methadone exposure in the 2 weeks prior to DTI, with median methadone dose prior to DTI of 62.5 mg (Interquartile range 40-82.5 mg; range 10-170 mg). The majority of patients (27/28) were also using fentanyl and/or heroin at the time of the initiation attempt. There were higher rates of severe withdrawal (3/8) in patients who had taken 3 or more doses of methadone in the week before DTI, as compared with those with fewer doses (3/20). Most (75%) were retained on buprenorphine at 30 days after DTI. We found that the tolerability of DTI varied by the degree of methadone exposure. Recency and pattern of methadone use should guide clinical decision-making in determining patient eligibility for DTI. We offer a preliminary framework to support clinicians in navigating these decisions. These findings expand the DTI literature to a previously excluded population and suggest that, with careful patient selection and protocol adaptation, DTI can be a viable pathway for some patients with recent methadone exposure.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158079/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43158079",
+        "doi": "10.1177/29767342261508300",
+        "journal": "Substance use & addiction journal",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-09T21:24:07.349Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "c011bfc30b09a7a68364",
+      "reserved_at": "2026-12-09T21:24:18.606Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90279,17 +90432,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 658,
+    "total_reservations": 660,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 183,
+      "4": 185,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 658
+      "SOURCE_VERIFIED": 660
     },
     "batches": [
       {
@@ -90309,7 +90462,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 158,
+        "count": 160,
         "pr_number": null,
         "blocker": null
       }
