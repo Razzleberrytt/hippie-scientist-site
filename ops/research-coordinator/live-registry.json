@@ -90388,6 +90388,159 @@
       "reservation_id": "c011bfc30b09a7a68364",
       "reserved_at": "2026-12-09T21:24:18.606Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43159181",
+      "title": "Intrapartum Fentanyl and Breastfeeding Initiation: A Dose-Dependent Relationship.",
+      "doi": "10.1097/CNJ.0000000000001435",
+      "source_title": "Intrapartum Fentanyl and Breastfeeding Initiation: A Dose-Dependent Relationship.",
+      "abstract": "This retrospective cohort study evaluated breastfeeding initiation among 300 patients who received intrapartum fentanyl. Two cohorts were created based on fentanyl dosage: 191 women who received ≤150 μg of fentanyl and 109 women who received >150 μg of fentanyl. The mothers were of diverse ethnicities, primiparous and multiparous, had indicated the choice to breastfeed on admission, were not using illicit substances or confounding medications, and delivered term infants vaginally or via scheduled cesarean section without complications. Breastfeeding success for each feeding was documented using LATCH scores. Intrapartum total fentanyl doses exceeding 150 μg appear to inversely affect the initiation of breastfeeding during the immediate postbirth recovery period. Prenatal education on alternative comfort measures to decrease fentanyl use and compassionate intrapartum nursing support are vital for supporting breastfeeding initiation after birth.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159181/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43159181",
+        "doi": "10.1097/CNJ.0000000000001435",
+        "journal": "Journal of Christian nursing : a quarterly publication of Nurses Christian Fellowship",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-10T09:49:07.135Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "97d3469aaeca93bf3c28",
+      "reserved_at": "2026-12-10T09:49:18.571Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43110571",
+      "title": "Hyperpolarisation-activated cyclic nucleotide-gated (HCN) channels in addiction: mechanisms, circuit plasticity, and therapeutic opportunities.",
+      "doi": "10.1016/j.pharmthera.2026.109153",
+      "source_title": "Hyperpolarisation-activated cyclic nucleotide-gated (HCN) channels in addiction: mechanisms, circuit plasticity, and therapeutic opportunities.",
+      "abstract": "Substance use disorders are characterised by persistent neuroadaptations within neural circuits involved in reward, motivation and cognition. Hyperpolarisation-activated cyclic nucleotide-gated (HCN) channels are key regulators of intrinsic neuronal excitability, yet their contribution to addiction has received comparatively limited attention. Growing evidence demonstrates that addictive substances, including nicotine, alcohol, cocaine, methamphetamine and opioids, alter HCN channel expression, trafficking and function across several addiction-related brain regions. These adaptations are highly context dependent, varying according to HCN isoform, neuronal population, neural circuit, substance and stage of drug exposure. Moreover, pharmacological and genetic manipulation of HCN channels can alter drug reinforcement, motivation, sensitization, withdrawal and relapse-related behaviours in preclinical models, supporting a functional contribution of HCN-dependent plasticity to addiction. However, the diversity of these effects argues against a uniform role for HCN channels or non-selective HCN inhibition as a therapeutic strategy. In this review, we integrate molecular, cellular and behavioural evidence across addictive substances to examine how HCN-dependent plasticity contributes to addiction-related circuit adaptations. We highlight both shared and drug-specific mechanisms, discuss current limitations in defining isoform- and circuit-specific HCN functions, and consider the therapeutic potential of selectively targeting pathological HCN signalling in substance use disorders.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110571/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "review",
+      "study_design": "Journal Article; Review",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43110571",
+        "doi": "10.1016/j.pharmthera.2026.109153",
+        "journal": "Pharmacology & therapeutics",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-10T09:49:07.136Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "33f0966df92487e9d0a9",
+      "reserved_at": "2026-12-10T09:49:18.571Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90432,17 +90585,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 660,
+    "total_reservations": 662,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 185,
+      "4": 187,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 660
+      "SOURCE_VERIFIED": 662
     },
     "batches": [
       {
@@ -90462,7 +90615,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 160,
+        "count": 162,
         "pr_number": null,
         "blocker": null
       }
