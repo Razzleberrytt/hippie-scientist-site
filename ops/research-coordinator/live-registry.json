@@ -90541,6 +90541,158 @@
       "reservation_id": "33f0966df92487e9d0a9",
       "reserved_at": "2026-12-10T09:49:18.571Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43110057",
+      "title": "Cardiorespiratory interactions between isotonitazene and dexmedetomidine in rats: Implications for emerging opioid and α₂-agonist mixtures.",
+      "doi": "10.1016/j.taap.2026.118130",
+      "source_title": "Cardiorespiratory interactions between isotonitazene and dexmedetomidine in rats: Implications for emerging opioid and α₂-agonist mixtures.",
+      "abstract": "Nitazene opioids and α₂-adrenergic agonists are increasingly relevant to an evolving illicit drug supply, yet their combined cardiorespiratory effects are poorly understood. We examined intravenous isotonitazene (ISO; 0.001, 0.003, and 0.01 mg/kg) and dexmedetomidine (DEX; 0.003 and 0.01 mg/kg), alone and in combination using a 4 × 3 factorial design in male and female Sprague-Dawley rats. Pulse-oximetry-derived oxygen saturation, respiratory rate (RR), and heart rate (HR) were measured for 90 min after administration. ISO produced dose-dependent decreases in oxygen saturation, with 0.01 mg/kg causing a marked and sustained effect. DEX produced pronounced early decreases in RR and HR but little decrease in oxygen saturation. In combination, DEX generally increased early bradypnea and bradycardia relative to ISO alone while attenuating the ISO-associated oxygen-saturation deficit. Atipamezole, a selective α₂-adrenoceptor antagonist (0.1 mg/kg), partially reversed the oxygen-saturation effect, shifting values toward those observed with ISO alone, but did not significantly reverse RR or HR suppression. These findings reveal endpoint-specific interactions between a potent μ-opioid receptor agonist and an α₂-adrenergic agonist. DEX can raise pulse-oximetry-derived oxygen saturation during ISO exposure while simultaneously contributing to bradypnea and bradycardia. The atipamezole finding is consistent with an α₂-adrenoceptor-mediated contribution, although functional α₂-receptor blockade was not independently demonstrated by reversal of the canonical DEX effects. Whether the oxygen-saturation effect reflects changes in arterial oxygenation, respiratory mechanics, metabolism, peripheral hemodynamics, or some combination remains unresolved.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43110057/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43110057",
+        "doi": "10.1016/j.taap.2026.118130",
+        "journal": "Toxicology and applied pharmacology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-11T03:38:41.633Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "87da3b92b3ad48649c97",
+      "reserved_at": "2026-12-11T03:38:52.873Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "42963004",
+      "title": "Evaluating the effects of xylazine on fentanyl-induced respiratory depression and recovery with rescue agents in rats.",
+      "doi": "10.1016/j.taap.2026.118097",
+      "source_title": "Evaluating the effects of xylazine on fentanyl-induced respiratory depression and recovery with rescue agents in rats.",
+      "abstract": "Despite the decrease in fatal opioid overdoses in the United States, fentanyl remains a major contributor to drug overdose deaths accounting for about 92% of opioid overdose deaths. Fentanyl is a mu opioid receptor agonist that is increasingly found in illicit drug mixtures containing alpha-2 adrenergic receptor agonists like xylazine. This study examined the effects of fentanyl and xylazine alone and in combination at an approximately 1:3 fentanyl-to-xylazine mass ratio, selected based on the reported composition of the Philadelphia drug supply. Whole-body plethysmography was used to assess respiratory function and the effects of rescue agents. Fentanyl alone (0.01 - 0.056 mg/kg, iv) produced dose-dependent decreases in tidal volume and minute volume, whereas xylazine alone (0.1 and 0.178 mg/kg, iv) did not produce significant changes in these respiratory parameters. Although respiratory depression did not differ significantly between fentanyl alone and the fentanyl-xylazine combination, the addition of xylazine altered the temporal pattern and persistence of fentanyl-induced changes in respiratory frequency, tidal volume, and minute volume. Co-administration of naloxone and atipamezole produced a rapid and sustained increase in respiratory activity, combining the rapid response observed with naloxone and the sustained response observed with atipamezole. These findings suggest that xylazine may alter the time course of fentanyl-induced respiratory depression and thereby complicate overdose reversal.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42963004/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "42963004",
+        "doi": "10.1016/j.taap.2026.118097",
+        "journal": "Toxicology and applied pharmacology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-11T03:38:41.633Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "ac1f3cea46c86af6b277",
+      "reserved_at": "2026-12-11T03:38:52.873Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90585,17 +90737,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 662,
+    "total_reservations": 664,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 187,
+      "4": 189,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 662
+      "SOURCE_VERIFIED": 664
     },
     "batches": [
       {
@@ -90615,7 +90767,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 162,
+        "count": 164,
         "pr_number": null,
         "blocker": null
       }
