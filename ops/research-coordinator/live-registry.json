@@ -90693,6 +90693,158 @@
       "reservation_id": "ac1f3cea46c86af6b277",
       "reserved_at": "2026-12-11T03:38:52.873Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43172485",
+      "title": "Chronic adolescent stress and adult morphine exposure interact to disrupt Th17:Treg balance in a sex-specific manner.",
+      "doi": "10.1016/j.bbi.2026.107336",
+      "source_title": "Chronic adolescent stress and adult morphine exposure interact to disrupt Th17:Treg balance in a sex-specific manner.",
+      "abstract": "A functional immune system relies on the maintenance of pro- and anti-inflammatory balance. When this balance is skewed, individuals exhibit increased susceptibility to infection or autoimmune disease. Developmental stress and opioid exposure have each been shown to induce immune dysregulation through altering the balance between pro- and anti-inflammatory signaling. In this study, we characterized the effects of developmental stress exposure and subsequent morphine dependence and spontaneous withdrawal on immune function, specifically T cell profile, in male and female rats. Male and female Wistar rats were exposed to chronic adolescent stress, followed by chronic morphine in adulthood. Repeated blood draws were conducted and processed for flow cytometry to examine circulating T cell profile characteristics longitudinally across the spectrum of exposure. At euthanasia, splenic T cell profile was also assessed. Chronic adolescent stress exposure and induction of morphine dependence each led to imbalances in a subset of immunostimulatory and immunosuppressive T cell populations in a sex-dependent manner. While overall T cell levels were primarily influenced by time and sex, stress and morphine interacted to shift immune balance, particularly in regulatory T cells and T cell ratios. Notably, prior stress exposure exacerbated morphine-related immune alterations, indicating heightened sensitivity to opioid effects. Future work aimed at interventions targeting the immune system in individuals who have experienced chronic adolescent stress and chronic opioid exposure may identify novel therapeutic strategies to mitigate immune dysregulation and its downstream consequences.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172485/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43172485",
+        "doi": "10.1016/j.bbi.2026.107336",
+        "journal": "Brain, behavior, and immunity",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-12T11:15:11.230Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "d2067b348cca439c26d2",
+      "reserved_at": "2026-12-12T11:15:19.736Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43172455",
+      "title": "Ketamine Induces Changes in Neural Complexity: A Multi-metric Cross-over EEG Study Analyzed with Mixed, Bayesian, and Permutation Approaches.",
+      "doi": "10.1016/j.neuroimage.2026.122395",
+      "source_title": "Ketamine Induces Changes in Neural Complexity: A Multi-metric Cross-over EEG Study Analyzed with Mixed, Bayesian, and Permutation Approaches.",
+      "abstract": "Ketamine produces rapid antidepressant effects in treatment-resistant major depressive disorder (TR-MDD) and offers a unique window into the neural dynamics of treatment response. We examined dose‑ and time‑dependent changes in EEG‑derived neural complexity following ketamine using a randomized, active-controlled, within-subject, crossover design. Twenty participants with TR-MDD received 50 µg fentanyl, 0.5 mg/kg ketamine, and 1.0 mg/kg ketamine intramuscularly across separate sessions. Resting-state EEG was recorded at baseline, 2 h, and 24 h post-dose. Neural complexity was quantified using Higuchi's Fractal Dimension (HFD), Lempel-Ziv Complexity (LZC), and Multiscale Entropy (MSE; across fine, intermediate, and coarse temporal scales). Data were analysed using linear mixed-effects models, Bayesian hierarchical models, and permutation testing. Across all the analytical frameworks, complexity was higher at 2 h than at 24 h, consistent with a transient increase at 2 h, most evident for HFD, LZC, and fine‑scale MSE. After standardization of scores, a combined ANOVA of the method differences found a significant Dose (linear) × Time (quadratic) interaction; interactions with method did not achieve significance. Exploratory analyses suggested that fine- and intermediate-scale MSE were more sensitive to ketamine dose than coarse-scale MSE. Correlation analyses indicated that complexity measures were not directly interchangeable yet showed similar temporal changes within individuals, suggesting partly overlapping information, with substantial shared variation between HFD and LZC. These findings indicate transient changes in EEG signal irregularity following ketamine. EEG complexity measures may therefore provide a non‑invasive index of ketamine's pharmacodynamic effects with potential utility for mechanistic and translational research in TR‑MDD.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172455/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43172455",
+        "doi": "10.1016/j.neuroimage.2026.122395",
+        "journal": "NeuroImage",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-12T11:15:11.231Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "f17a18282026e129e9a7",
+      "reserved_at": "2026-12-12T11:15:19.736Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90737,17 +90889,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 664,
+    "total_reservations": 666,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 189,
+      "4": 191,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 664
+      "SOURCE_VERIFIED": 666
     },
     "batches": [
       {
@@ -90767,7 +90919,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 164,
+        "count": 166,
         "pr_number": null,
         "blocker": null
       }
