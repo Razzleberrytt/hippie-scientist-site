@@ -90845,6 +90845,158 @@
       "reservation_id": "f17a18282026e129e9a7",
       "reserved_at": "2026-12-12T11:15:19.736Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43180025",
+      "title": "Bidirectional potentiation of xylazine- and fentanyl-induced respiratory depression is reversed by naloxone and atipamezole.",
+      "doi": "10.1016/j.neuropharm.2026.111313",
+      "source_title": "Bidirectional potentiation of xylazine- and fentanyl-induced respiratory depression is reversed by naloxone and atipamezole.",
+      "abstract": "Xylazine is a potent ⍺ 2 -adrenergic receptor agonist sedative and dangerous adulterant in illicit fentanyl supplies, contributing to a rising number of opioid-related overdose deaths in the United States. In the present study, we found that xylazine dose-dependently potentiated fentanyl-induced respiratory depression in male and female Long Evans rats, indicated by greater decreases in minute ventilation and increases in apneic pauses. Fentanyl dose-dependently potentiated xylazine-induced respiratory depression, indicating a bidirectional effect. Naloxone effectively reversed fentanyl-induced respiratory depression but only partially and transiently reversed respiratory depression that was induced by a fentanyl+xylazine combination. The ⍺ 2 -adrenergic receptor antagonist atipamezole reversed fentanyl+xylazine-induced respiratory depression. The combination of subeffective doses of naloxone and atipamezole restored respiration to baseline levels. Pharmacokinetic analysis eliminated drug-drug interactions as the underlying mechanism for additive effects of fentanyl+xylazine. These findings underscore sustained impairments in respiratory function that are caused by the fentanyl+xylazine combination, which may contribute to the high lethality of xylazine-associated polydrug overdoses in humans. These findings highlight the treatment limitations of naloxone and need for novel therapeutics that can mitigate threats of nonopioid adulterants in the illicit opioid supply.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180025/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43180025",
+        "doi": "10.1016/j.neuropharm.2026.111313",
+        "journal": "Neuropharmacology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-13T18:02:22.177Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "779b8ee786cebe7e54e2",
+      "reserved_at": "2026-12-13T18:02:31.069Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43179053",
+      "title": "Improving the Screening and Management of Substance Use in Hospitalized Adolescents.",
+      "doi": "10.1097/pq9.0000000000000956",
+      "source_title": "Improving the Screening and Management of Substance Use in Hospitalized Adolescents.",
+      "abstract": "Overdose-related deaths in adolescents have increased, whereas inpatient providers fail to screen for and address substance use (SU) in hospitalized adolescents. We aimed to increase SU screening, mitigate withdrawal risk, and improve resource and treatment provision. Our SMART aim was to increase the percentage of encounters for hospitalized adolescents screened for SU from 50% to 80% in 6 months. Encounters included patients aged 12-21 years, excluding nonverbal patients and those with intellectual disabilities. We used the Model for Improvement and analyzed results over time. We integrated a validated screen, (Car, Relax, Alone, Forget, Friends/Family, Trouble 2.1) and brief interventions into a standardized psychosocial history workflow. We created SU and withdrawal risk assessment and management guides. A total of 1,049 encounters were reviewed from January 2023 to December 2024. SU screening increased from a mean of 50%- 74% of encounters, and validated screens increased from 0% to 62%. Overall, 19% (n = 78) of, Car, Relax, Alone, Forget, Friends/Family, Trouble screens were positive, with 6% (n = 26) indicating medium risk and 13% (n = 52) indicating high risk for SU disorder. Staff performed brief interventions in 95% (n = 385) of encounters using a validated screen. The percentage of patients with a positive screen who received resources increased from a mean of 15%-39%. Monitoring and responding to potential withdrawal symptoms occurred in 28% (n = 5) of encounters at risk for opioid withdrawal and 67% (n = 2) of encounters at risk for alcohol withdrawal. Additionally, 39% (n = 7) of patients with screens positive for SU other than alcohol or cannabis received a naloxone prescription. We increased SU screening, mitigated withdrawal risk, and provided brief interventions and resources for hospitalized adolescents.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43179053/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43179053",
+        "doi": "10.1097/pq9.0000000000000956",
+        "journal": "Pediatric quality & safety",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-13T18:02:22.178Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "2bd7e2fac57bb121d1b7",
+      "reserved_at": "2026-12-13T18:02:31.069Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -90889,17 +91041,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 666,
+    "total_reservations": 668,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 191,
+      "4": 193,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 666
+      "SOURCE_VERIFIED": 668
     },
     "batches": [
       {
@@ -90919,7 +91071,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 166,
+        "count": 168,
         "pr_number": null,
         "blocker": null
       }
