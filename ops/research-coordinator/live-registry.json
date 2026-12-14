@@ -90997,6 +90997,158 @@
       "reservation_id": "2bd7e2fac57bb121d1b7",
       "reserved_at": "2026-12-13T18:02:31.069Z",
       "source_branch": "main"
+    },
+    {
+      "pmid": "43170642",
+      "title": "Surface Swabbing to Monitor Drug Use Among Different High-Risk Populations: Nightclubs and Areas Frequented by Unhoused Individuals.",
+      "doi": "10.1093/jat/bkag106",
+      "source_title": "Surface Swabbing to Monitor Drug Use Among Different High-Risk Populations: Nightclubs and Areas Frequented by Unhoused Individuals.",
+      "abstract": "The illicit drug landscape in the United States continues to rapidly shift, and novel drug surveillance methods are needed to complement other monitoring methods. We tested surface swabbing as a novel non-human-subjects method of drug surveillance. Specifically, we examined the population specificity of surface swab results by focusing on venues and areas frequented by two populations with unique risk for drug use and exposure-electronic dance music (EDM) nightclub attendees and unhoused individuals. The study was conducted in New York City in 2026. We conducted 57 swabbings-29 inside EDM nightclubs and 28 at areas that appeared to be frequented by unhoused individuals. Liquid chromatography tandem quadrupole mass spectrometry was used for quantitative testing. We detected cocaine on 56.1% of surface swabs overall, and the prevalence was higher in nightclubs than in other areas (72.4% vs. 39.3%, p=.012). Ketamine was detected on 28.1% of surfaces overall, and while 55.2% of nightclub surfaces tested positive, ketamine was not detected on any non-nightclub surfaces (p<.001). 3,4-methylenedioxymethamphetamine was detected on 12.3% of surfaces, but while it was detected on 24.1% of nightclub surfaces, it was not detected on any non-nightclub surfaces (p=.010). Methamphetamine was detected on 10.5% of surfaces, but while it was detected on 21.4% of surfaces of areas frequented by the unhoused, it was not detected on any nightclub surfaces (p=.010). There were also two detections of fentanyl and 4-ANPP and one detection of medetomidine in areas frequented by the unhoused, and no detections in nightclubs. In conclusion, surface swabbing to monitor drug consumption trends is beginning to show promise as a novel non-human-subjects surveillance method. We have determined population specificity which suggests that this method can help provide a nuanced approach to monitoring specific types of population.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170642/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43170642",
+        "doi": "10.1093/jat/bkag106",
+        "journal": "Journal of analytical toxicology",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-14T08:02:36.035Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "1de899571a377d7eb22f",
+      "reserved_at": "2026-12-14T08:02:43.612Z",
+      "source_branch": "main"
+    },
+    {
+      "pmid": "43180719",
+      "title": "\"It is the Right Thing to Do\": An Implementation Case Study of Establishing a Rooming-in Program for Caregivers and Babies at Risk of Neonatal Abstinence Syndrome.",
+      "doi": "10.2147/SAR.S646821",
+      "source_title": "\"It is the Right Thing to Do\": An Implementation Case Study of Establishing a Rooming-in Program for Caregivers and Babies at Risk of Neonatal Abstinence Syndrome.",
+      "abstract": "A rooming-in model of care (keeping mothers/caregivers and infants together) is an evidence-based approach supporting mothers involved in substance use during pregnancy and babies at risk of Neonatal Abstinence Syndrome (NAS). Implementing this care model in acute care settings is complex, requiring a shift in practices and culture. We illustrate the conditions required to establish a rooming-in program. Through a case study of an established program that implemented a NAS rooming-in model, we explored team-based processes and essential components involved in the initial phases of program implementation. Informed by Implementation and Collaboration Frameworks , we conducted semi-structured interviews with the program champions and founders, observed and reviewed team meetings and program documents. We used inductive and deductive thematic analysis processes. The program's early adoption and implementation were impacted by contextual global and inner conditions, interconnected team dynamic processes (including alignment of goals and expectations, building strong relationships, individual and team capacity, trust, partnerships, and shared responsibilities across interprofessional care providers and with families), and a set of enabling conditions, facilitators and barriers. Observing success sustained momentum for scaling change. The team operationalized a transition into a well-established program, centered on hopeful care. Findings can inform the development of similar programs.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180719/",
+      "research_domain": "withdrawal-dependence-nps",
+      "category": "withdrawal_dependence_nps",
+      "relevance_reason": "PubMed identity-only source candidates; independent semantic review, clinical interpretation, DOI/title deduplication and source hydration remain under existing governance.",
+      "evidence_class": "mixed",
+      "study_design": "Journal Article",
+      "study_details": {
+        "hydration": "pubmed_efetch_xml",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "structured_semantic_extraction": "pending_independent_review"
+      },
+      "population": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "intervention": {
+        "status": "pending_independent_review",
+        "source": "verified PubMed abstract"
+      },
+      "outcomes": [
+        "Structured outcome extraction pending independent scientific review; verified source abstract retained verbatim."
+      ],
+      "conclusion_direction": "not_applicable",
+      "interaction_evidence_level": "none",
+      "uncertainty": {
+        "status": "pending_independent_review",
+        "note": "Source identity is verified; clinical and semantic interpretation is intentionally deferred."
+      },
+      "adverse_effects": {
+        "status": "pending_independent_review"
+      },
+      "interactions": {
+        "status": "pending_independent_review"
+      },
+      "limitations": {
+        "status": "pending_independent_review",
+        "note": "Hydration does not infer study limitations beyond the source metadata and abstract."
+      },
+      "provenance": {
+        "source": "PubMed EFetch XML",
+        "pmid": "43180719",
+        "doi": "10.2147/SAR.S646821",
+        "journal": "Substance abuse and rehabilitation",
+        "publication_year": 2026,
+        "hydrated_at": "2026-12-14T08:02:36.035Z",
+        "source_verification": "title and abstract fetched directly from PubMed; semantic review pending"
+      },
+      "signals": {
+        "safety": 0,
+        "evidence_gap": 1,
+        "contradiction": 0,
+        "novelty": 0.5,
+        "graph_connectivity": 0
+      },
+      "clinical_claim": false,
+      "causal_claim": false,
+      "positive_claim": false,
+      "single_ingredient_claim": false,
+      "interaction_claim": false,
+      "priority_score": 4,
+      "lane": "4",
+      "batch_id": "rolling-0003",
+      "state": "SOURCE_VERIFIED",
+      "research_only": true,
+      "reservation_id": "8075a443a6f4aa2e84c3",
+      "reserved_at": "2026-12-14T08:02:43.612Z",
+      "source_branch": "main"
     }
   ],
   "batches": [
@@ -91041,17 +91193,17 @@
   "observatory": {
     "schema_version": 1,
     "active_batch_id": "rolling-0003",
-    "total_reservations": 668,
+    "total_reservations": 670,
     "by_lane": {
       "1": 76,
       "2": 120,
       "3": 54,
-      "4": 193,
+      "4": 195,
       "5": 225
     },
     "by_state": {
       "RELEASED": 500,
-      "SOURCE_VERIFIED": 668
+      "SOURCE_VERIFIED": 670
     },
     "batches": [
       {
@@ -91071,7 +91223,7 @@
       {
         "id": "rolling-0003",
         "state": "ACTIVE",
-        "count": 168,
+        "count": 170,
         "pr_number": null,
         "blocker": null
       }
