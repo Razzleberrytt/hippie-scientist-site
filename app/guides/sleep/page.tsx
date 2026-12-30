@@ -179,7 +179,7 @@ const COMPARISONS: GuideCard[] = [
     desc: 'Simple, lower-cost first trial vs premium cognition-branded magnesium.',
   },
   {
-    href: '/guides/sleep/sleep-herbs-vs-melatonin/',
+    href: '/guides/compare/sleep-herbs-vs-melatonin/',
     title: 'Sleep Herbs vs Melatonin',
     desc: 'Valerian, passionflower and lemon balm compared to melatonin.',
   },

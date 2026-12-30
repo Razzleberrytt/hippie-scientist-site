@@ -372,7 +372,7 @@ export default function SleepStackGuidePage() {
                   ['/guides/sleep/magnesium-types-for-sleep/', 'Magnesium Types for Sleep', 'Form differences without a fake sleep ranking.'],
                   ['/guides/sleep/l-theanine-for-sleep/', 'L-Theanine for Sleep', 'Human evidence, uncertainty, and product context.'],
                   ['/guides/sleep/ashwagandha-for-sleep/', 'Ashwagandha for Sleep', 'Trial evidence plus thyroid, pregnancy, liver, and medication cautions.'],
-                  ['/guides/sleep/sleep-herbs-vs-melatonin/', 'Sleep Herbs vs Melatonin', 'Why circadian timing and sedative-style claims are not interchangeable.'],
+                  ['/guides/compare/sleep-herbs-vs-melatonin/', 'Sleep Herbs vs Melatonin', 'Why circadian timing and sedative-style claims are not interchangeable.'],
                   ['/guides/sleep/best-herbs-for-sleep/', 'Sleep Evidence Hub', 'Compare sleep options across the broader evidence cluster.'],
                 ].map(([href, label, text]) => (
                   <Link key={href} href={href} className="group rounded-[0.75rem] border border-brand-900/10 bg-white p-4 shadow-sm transition hover:border-brand-700/30">

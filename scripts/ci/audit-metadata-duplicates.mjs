@@ -1,6 +1,10 @@
 import fs from 'node:fs'
 
 const manifestPath = 'public/data/runtime-manifests/route-manifest.json'
+if (!fs.existsSync('out')) {
+  console.error('[metadata-audit] built output is missing. Run npm run build before this audit.')
+  process.exit(2)
+}
 const routes = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
 const redirectSources = new Set(
   fs.readFileSync('public/_redirects', 'utf8')

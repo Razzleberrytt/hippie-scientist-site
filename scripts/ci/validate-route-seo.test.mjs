@@ -55,4 +55,40 @@ describe('validate-route-seo production source scan', () => {
     expect(result.stdout).not.toContain('/missing-schema-fixture/')
     expect(result.stdout).not.toContain('/missing-spec-fixture/')
   })
+  it('recognizes localized catch-all pages, static route handlers, and public assets', () => {
+    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'route-seo-route-families-'))
+
+    write('app/page.tsx', 'export default function Page() { return null }')
+    write(
+      'app/lead-magnets/adhd-supplement-starter-checklist/page.tsx',
+      'export default function RequiredRoute() { return null }',
+    )
+    write(
+      'app/es/[...segments]/page.tsx',
+      'export function generateStaticParams() { return [{ segments: ["objetivos", "ansiedad"] }] }',
+    )
+    write('app/updates/evidence-changes.xml/route.ts', "export const dynamic = 'force-static'\n")
+    write('public/data/ai-entities/manifest.json', '{}')
+    write(
+      'lib/routes.ts',
+      [
+        "export const translated = { href: '/es/objetivos/ansiedad/' }",
+        "export const feed = { href: '/updates/evidence-changes.xml' }",
+        "export const asset = { href: '/data/ai-entities/manifest.json' }",
+        "export const missing = { href: '/missing-production/' }",
+      ].join('\n'),
+    )
+
+    const validator = path.resolve(process.cwd(), 'scripts/ci/validate-route-seo.mjs')
+    const result = spawnSync(process.execPath, [validator], {
+      cwd: tmpDir,
+      encoding: 'utf8',
+    })
+
+    expect(result.status).toBe(0)
+    expect(result.stdout).not.toContain('Broken internal href /es/objetivos/ansiedad/')
+    expect(result.stdout).not.toContain('Broken internal href /updates/evidence-changes.xml')
+    expect(result.stdout).not.toContain('Broken internal href /data/ai-entities/manifest.json')
+    expect(result.stdout).toContain('Broken internal href /missing-production/ in lib/routes.ts')
+  })
 })

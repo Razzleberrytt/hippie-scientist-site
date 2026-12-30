@@ -41,6 +41,7 @@ function collectFiles(dir, matcher = null) {
 }
 
 const pageFiles = collectFiles('app', (name) => pageFilePattern.test(name))
+const routeHandlerFiles = collectFiles('app', (name) => name === 'route.ts')
 const sourceFiles = [
   ...collectFiles('app'),
   ...collectFiles('components'),
@@ -49,7 +50,7 @@ const sourceFiles = [
 
 const toRoute = (file) => {
   const withoutApp = file.replace(/^app\//, '')
-  const rel = withoutApp.replace(/(^|\/)page\.(tsx|ts|jsx|js)$/, '')
+  const rel = withoutApp.replace(/(^|\/)(?:page\.(tsx|ts|jsx|js)|route\.ts)$/, '')
   if (!rel) return '/'
   return '/' + rel.split('/').filter(Boolean).filter((s) => !/^\(.*\)$/.test(s)).join('/')
 }
@@ -57,8 +58,29 @@ const isDynamic = (r) => /\[[^\]]+\]/.test(r)
 const hasGsp = (txt) => /export\s+(async\s+)?function\s+generateStaticParams/.test(txt) || /export\s+const\s+generateStaticParams\s*=/.test(txt) || /export\s*\{[^}]*generateStaticParams[^}]*\}/s.test(txt)
 
 const routes = pageFiles.map((f) => ({ file: f, route: toRoute(f), dynamic: isDynamic(toRoute(f)), gsp: hasGsp(read(f)) }))
-const staticRoutes = new Set(routes.filter((r) => !r.dynamic).map((r) => r.route))
+const routeHandlerRoutes = routeHandlerFiles.map((f) => toRoute(f))
+const staticRoutes = new Set([
+  ...routes.filter((r) => !r.dynamic).map((r) => r.route),
+  ...routeHandlerRoutes.filter((route) => !isDynamic(route)),
+])
 const dynamicRoutes = routes.filter((r) => r.dynamic)
+const dynamicRouteHandlers = routeHandlerRoutes.filter(isDynamic)
+const publicRoot = path.resolve(root, 'public')
+const hasPublicAsset = (route) => {
+  const candidate = path.resolve(publicRoot, `.${route}`)
+  return candidate.startsWith(`${publicRoot}${path.sep}`) && exists(path.relative(root, candidate)) && fs.statSync(candidate).isFile()
+}
+const matchesDynamicRoute = (route, candidate) => {
+  const parts = route.split('/').filter(Boolean)
+  let pattern = '^'
+  for (const part of parts) {
+    if (/^\[\[\.\.\.[^\]]+\]\]$/.test(part)) pattern += '(?:/.+)?'
+    else if (/^\[\.\.\.[^\]]+\]$/.test(part)) pattern += '/.+'
+    else if (/^\[[^\]]+\]$/.test(part)) pattern += '/[^/]+'
+    else pattern += `/${part.replace(/[|\\{}()[\]^$+*?.-]/g, '\\$&')}`
+  }
+  return new RegExp(`${pattern}/?$`).test(candidate)
+}
 
 const errors = []
 const warnings = []
@@ -127,11 +149,8 @@ for (const sf of sourceFiles) {
       const pathOnly = href.split('?')[0].split('#')[0]
       const normalized = pathOnly.replace(/\/+$/, '') || '/'
       const existsStatic = staticRoutes.has(normalized)
-      const matchesDynamic = dynamicRoutes.some((d) => {
-        const re = new RegExp('^' + d.route.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\\\[[^\]]+\\\]/g, '[^/]+') + '$')
-        return re.test(normalized)
-      })
-      if (!existsStatic && !matchesDynamic) warnings.push(`Broken internal href ${href} in ${sf}`)
+      const matchesDynamic = [...dynamicRoutes.map((d) => d.route), ...dynamicRouteHandlers].some((route) => matchesDynamicRoute(route, normalized))
+      if (!existsStatic && !matchesDynamic && !hasPublicAsset(normalized)) warnings.push(`Broken internal href ${href} in ${sf}`)
     }
   }
 }
