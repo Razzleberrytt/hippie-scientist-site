@@ -34,6 +34,12 @@
  *   delete invalid.publicationStatus
  */
 
+function fixturePublicationStatusCheckedAt() {
+  // Synthetic test data only. Keep ordinary contract fixtures recent; the
+  // dedicated freshness tests below use explicit dates and a fixed clock.
+  return new Date().toISOString().slice(0, 10)
+}
+
 /** A complete, valid canonical research object. */
 export function canonicalResearchObject(overrides = {}) {
   return {
@@ -56,7 +62,7 @@ export function canonicalResearchObject(overrides = {}) {
     // Publication provenance. Required of every canonical research object, and
     // the pack projected from one has to repeat it exactly — see packSourceFrom.
     publicationStatus: 'published',
-    publicationStatusCheckedAt: '2026-08-29',
+    publicationStatusCheckedAt: fixturePublicationStatusCheckedAt(),
     publicationStatusAuthorityUrl: 'https://onlinelibrary.wiley.com/doi/abs/10.1002/ptr.7598',
 
     ...overrides,
