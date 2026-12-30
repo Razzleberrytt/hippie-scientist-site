@@ -32,4 +32,15 @@ describe('sleep herbs vs melatonin canonical ownership', () => {
       expect(source).toContain('Response.redirect(url.toString(), 301)')
     }
   })
+  it('links sleep-guide surfaces directly to the canonical comparison', () => {
+    const sourceFiles = [
+      'app/guides/sleep/page.tsx',
+      'app/guides/sleep/sleep-stack-guide/page.tsx',
+    ]
+    for (const file of sourceFiles) {
+      const source = fs.readFileSync(path.join(root, file), 'utf8')
+      expect(source).toContain(winner)
+      expect(source).not.toContain('/guides/sleep/sleep-herbs-vs-melatonin/')
+    }
+  })
 })
