@@ -22,7 +22,7 @@ const canonicalHumanObject = canonicalResearchObject({
   limitation: 'The evidence is limited by study size, formulation differences, and population differences.',
   primarySourceUrl: 'https://pubmed.ncbi.nlm.nih.gov/31517876/',
   publicationStatusAuthorityUrl: 'https://pubmed.ncbi.nlm.nih.gov/31517876/',
-  publicationStatusCheckedAt: '2026-08-29',
+  publicationStatusCheckedAt: new Date().toISOString().slice(0, 10),
   trialCount: 2,
   participants: 120,
   doseContext: 'Study-specific extract and dose context only; not a consumer dosing instruction.',
