@@ -11,7 +11,7 @@ const here = path.dirname(fileURLToPath(import.meta.url))
 const researchObjects = JSON.parse(fs.readFileSync(path.resolve(here, '../../../data/distribution/research-objects.json'), 'utf8'))
 const canonical = researchObjects.find((item) => item.id === 'ashwagandha-stress-evidence')
 // Injected clock keeps freshness-boundary regressions deterministic.
-const FIXED_NOW = new Date('2026-08-29T12:00:00Z')
+const FIXED_NOW = new Date('2026-12-30T12:00:00Z')
 
 function clone(value) {
   return JSON.parse(JSON.stringify(value))
@@ -21,7 +21,7 @@ describe('distribution publication integrity', () => {
   it('projects the exact canonical publication-integrity payload', () => {
     const pack = buildDistributionPackFromResearchObject(canonical)
     expect(pack.source.publicationStatus).toBe('published')
-    expect(pack.source.publicationStatusCheckedAt).toBe('2026-08-29')
+    expect(pack.source.publicationStatusCheckedAt).toBe('2026-12-30')
     expect(pack.source.publicationStatusAuthorityUrl).toBe('https://onlinelibrary.wiley.com/doi/abs/10.1002/ptr.7598')
     expect(validateDistributionPublicationIntegrity(pack, canonical, { now: FIXED_NOW })).toEqual([])
   })
@@ -60,8 +60,8 @@ describe('distribution publication integrity', () => {
   it('rejects future-dated publication verification', () => {
     const researchObject = clone(canonical)
     const pack = buildDistributionPackFromResearchObject(canonical)
-    researchObject.publicationStatusCheckedAt = '2026-08-30'
-    pack.source.publicationStatusCheckedAt = '2026-08-30'
+    researchObject.publicationStatusCheckedAt = '2026-12-31'
+    pack.source.publicationStatusCheckedAt = '2026-12-31'
     expect(validateDistributionPublicationIntegrity(pack, researchObject, { now: FIXED_NOW }).join('\n')).toMatch(/future-dated/i)
   })
 
